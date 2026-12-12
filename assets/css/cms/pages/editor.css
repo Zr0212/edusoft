@@ -41,110 +41,209 @@
     font-size: 0.82rem;
 }
 
-/* Rich Text Editor Toolbar & Surface */
+/* Rich Text Editor (Quill 2 Snow Integration) */
+.cms-rte-card {
+    padding: 0;
+    overflow: visible;
+}
+
 .cms-rte-wrapper {
-    border: 1px solid #CBD5E1;
-    border-radius: 12px;
-    overflow: hidden;
+    border: none;
+    border-radius: 16px;
     background: #FFFFFF;
 }
 
-.cms-rte-toolbar {
+.cms-rte-toolbar.ql-toolbar.ql-snow {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.3rem;
-    padding: 0.55rem 0.75rem;
+    gap: 0.35rem 0.25rem;
+    padding: 0.65rem 0.85rem;
     background: #F8FAFC;
+    border: none;
     border-bottom: 1px solid #E2E8F0;
+    border-radius: 16px 16px 0 0;
     position: sticky;
     top: var(--cms-topbar-h);
     z-index: 15;
+    font-family: inherit;
 }
 
-.cms-rte-btn {
-    height: 32px;
-    min-width: 32px;
-    padding: 0 0.5rem;
-    border-radius: 7px;
-    border: 1px solid transparent;
-    background: transparent;
-    color: #334155;
-    font-size: 0.82rem;
-    font-weight: 600;
-    cursor: pointer;
+.cms-rte-toolbar.ql-snow .ql-formats {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    gap: 0.25rem;
+    margin-right: 0.45rem;
+    padding-right: 0.45rem;
+    border-right: 1px solid #E2E8F0;
 }
 
-.cms-rte-btn:hover {
+.cms-rte-toolbar.ql-snow .ql-formats:last-child {
+    border-right: none;
+    margin-right: 0;
+    padding-right: 0;
+}
+
+.cms-rte-toolbar.ql-snow button,
+.cms-rte-toolbar.ql-snow .ql-picker-label {
+    border-radius: 7px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cms-rte-toolbar.ql-snow button:hover,
+.cms-rte-toolbar.ql-snow .ql-picker-label:hover {
     background: #E2E8F0;
-    color: #0F172A;
 }
 
-.cms-rte-btn.is-active {
+.cms-rte-toolbar.ql-snow button.ql-active,
+.cms-rte-toolbar.ql-snow .ql-picker-label.ql-active {
     background: #DBEAFE;
     color: #0072FF;
 }
 
-.cms-rte-sep {
-    width: 1px;
-    height: 20px;
-    background: #CBD5E1;
-    margin: 0 0.2rem;
+/* Vietnamese labels for Quill pickers */
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header { width: 112px; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-label::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-item::before { content: 'Văn bản'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="2"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="2"]::before { content: 'Tiêu đề H2'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="3"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="3"]::before { content: 'Tiêu đề H3'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="4"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="4"]::before { content: 'Tiêu đề H4'; }
+
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size { width: 88px; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-label::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-item::before { content: 'Cỡ thường'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-label[data-value="small"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-item[data-value="small"]::before { content: 'Chữ nhỏ'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-label[data-value="large"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-item[data-value="large"]::before { content: 'Chữ lớn'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-label[data-value="huge"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-size .ql-picker-item[data-value="huge"]::before { content: 'Rất lớn'; }
+
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font { width: 102px; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-label::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-item::before { content: 'Font Inter'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="serif"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="serif"]::before { content: 'Serif'; }
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="monospace"]::before,
+.cms-rte-toolbar.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="monospace"]::before { content: 'Monospace'; }
+
+.cms-rte-extra-actions {
+    margin-left: auto;
+    gap: 0.35rem;
 }
 
-.cms-rte-surface {
-    min-height: 420px;
-    max-height: 680px;
+.cms-rte-toolbar.ql-snow button.cms-rte-extra-btn {
+    width: auto !important;
+    height: 28px !important;
+    padding: 0 0.65rem !important;
+    border-radius: 7px !important;
+    border: 1px solid #CBD5E1 !important;
+    background: #FFFFFF !important;
+    color: #334155 !important;
+    font-size: 0.78rem !important;
+    font-weight: 600 !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.cms-rte-toolbar.ql-snow button.cms-rte-extra-btn:hover {
+    background: #F1F5F9 !important;
+    color: #0F172A !important;
+}
+
+.cms-rte-toolbar.ql-snow button.cms-rte-extra-btn.is-active {
+    background: #DBEAFE !important;
+    border-color: #93C5FD !important;
+    color: #0072FF !important;
+}
+
+.cms-rte-quill-host.ql-container.ql-snow {
+    border: none;
+    border-radius: 0 0 16px 16px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.cms-rte-quill-host .ql-editor {
+    min-height: 440px;
+    max-height: 700px;
     overflow-y: auto;
-    padding: 1.25rem 1.35rem;
+    padding: 1.35rem 1.5rem;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
     font-size: 0.98rem;
-    line-height: 1.7;
+    line-height: 1.75;
     color: #1E293B;
-    outline: none;
 }
 
-.cms-rte-surface h2 { font-size: 1.35rem; margin: 1.25rem 0 0.65rem; color: #0F172A; }
-.cms-rte-surface h3 { font-size: 1.15rem; margin: 1rem 0 0.5rem; color: #0F172A; }
-.cms-rte-surface p { margin: 0 0 0.9rem; }
-.cms-rte-surface ul,
-.cms-rte-surface ol { padding-left: 1.4rem; margin: 0 0 0.9rem; list-style: revert; }
-.cms-rte-surface blockquote {
+.cms-rte-quill-host .ql-editor.ql-blank::before {
+    left: 1.5rem;
+    right: 1.5rem;
+    color: #94A3B8;
+    font-style: normal;
+}
+
+.cms-rte-quill-host .ql-editor h2 { font-size: 1.38rem; font-weight: 700; margin: 1.25rem 0 0.65rem; color: #0F172A; }
+.cms-rte-quill-host .ql-editor h3 { font-size: 1.16rem; font-weight: 700; margin: 1rem 0 0.5rem; color: #0F172A; }
+.cms-rte-quill-host .ql-editor h4 { font-size: 1.02rem; font-weight: 700; margin: 0.9rem 0 0.45rem; color: #0F172A; }
+.cms-rte-quill-host .ql-editor p { margin: 0 0 0.9rem; }
+.cms-rte-quill-host .ql-editor blockquote {
     border-left: 4px solid #0072FF;
     background: #F0F7FF;
     padding: 0.75rem 1rem;
     margin: 1rem 0;
+    border-radius: 0 10px 10px 0;
+    color: #1E3A8A;
 }
-.cms-rte-surface pre {
+.cms-rte-quill-host .ql-editor pre.ql-syntax,
+.cms-rte-quill-host .ql-editor .ql-code-block-container {
     background: #0F172A;
     color: #E2E8F0;
-    padding: 0.85rem;
-    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    margin: 1rem 0;
 }
-.cms-rte-surface img {
+.cms-rte-quill-host .ql-editor img {
     max-width: 100%;
+    height: auto;
     border-radius: 10px;
     margin: 0.75rem 0;
 }
-.cms-rte-surface table {
+.cms-rte-quill-host .ql-editor table {
     width: 100%;
     border-collapse: collapse;
-    margin: 0.85rem 0;
+    margin: 0.9rem 0;
 }
-.cms-rte-surface th,
-.cms-rte-surface td {
+.cms-rte-quill-host .ql-editor th,
+.cms-rte-quill-host .ql-editor td {
     border: 1px solid #CBD5E1;
-    padding: 0.45rem 0.65rem;
+    padding: 0.5rem 0.7rem;
+}
+
+/* Fallback surface when Quill CDN is unavailable offline */
+.cms-rte-surface {
+    min-height: 440px;
+    padding: 1.35rem 1.5rem;
+    font-size: 0.98rem;
+    line-height: 1.75;
+    color: #1E293B;
+    outline: none;
+}
+
+.cms-rte-quill-host[hidden],
+.cms-rte-source[hidden] {
+    display: none !important;
 }
 
 .cms-rte-source {
     width: 100%;
-    min-height: 420px;
-    padding: 1rem;
+    min-height: 440px;
+    padding: 1rem 1.25rem;
     border: none;
+    border-radius: 0 0 16px 16px;
     outline: none;
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     font-size: 0.85rem;

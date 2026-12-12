@@ -13,7 +13,8 @@
     <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
     <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
     <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
-    <link rel="stylesheet" href="../assets/css/cms/pages/editor.css?v=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">
+    <link rel="stylesheet" href="../assets/css/cms/pages/editor.css?v=1.1">
     <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
 </head>
 <body class="cms-body">
@@ -57,32 +58,62 @@
                     </div>
                 </section>
 
-                <section class="cms-card" style="padding:0;overflow:hidden;">
-                    <div class="cms-rte-wrapper" style="border:none;">
-                        <div class="cms-rte-toolbar" id="rteToolbar" role="toolbar" aria-label="Công cụ định dạng văn bản">
-                            <button type="button" class="cms-rte-btn" data-cmd="h2" title="Tiêu đề H2">H2</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="h3" title="Tiêu đề H3">H3</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="p" title="Đoạn văn">P</button>
-                            <span class="cms-rte-sep"></span>
-                            <button type="button" class="cms-rte-btn" data-cmd="bold" title="In đậm"><strong>B</strong></button>
-                            <button type="button" class="cms-rte-btn" data-cmd="italic" title="In nghiêng"><em>I</em></button>
-                            <button type="button" class="cms-rte-btn" data-cmd="underline" title="Gạch chân"><u>U</u></button>
-                            <span class="cms-rte-sep"></span>
-                            <button type="button" class="cms-rte-btn" data-cmd="insertUnorderedList" title="Danh sách dấu chấm">• List</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="insertOrderedList" title="Danh sách đánh số">1. List</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="blockquote" title="Trích dẫn">“Trích”</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="insertCode" title="Khối mã">&lt;code&gt;</button>
-                            <span class="cms-rte-sep"></span>
-                            <button type="button" class="cms-rte-btn" data-cmd="createLink" title="Chèn liên kết">Link</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="insertImage" title="Chèn ảnh từ Media">Ảnh</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="insertTable" title="Chèn bảng">Bảng</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="hr" title="Đường kẻ ngang">—</button>
-                            <span class="cms-rte-sep"></span>
-                            <button type="button" class="cms-rte-btn" data-cmd="undo" title="Hoàn tác">↶</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="redo" title="Làm lại">↷</button>
-                            <button type="button" class="cms-rte-btn" data-cmd="toggleSource" style="margin-left:auto;" title="Chế độ HTML">HTML</button>
+                <section class="cms-card cms-rte-card">
+                    <div class="cms-rte-wrapper" id="rteWrapper">
+                        <div class="cms-rte-toolbar ql-toolbar ql-snow" id="rteToolbar" role="toolbar" aria-label="Công cụ định dạng văn bản">
+                            <span class="ql-formats">
+                                <select class="ql-header" title="Kiểu tiêu đề / đoạn văn">
+                                    <option value="2">Tiêu đề H2</option>
+                                    <option value="3">Tiêu đề H3</option>
+                                    <option value="4">Tiêu đề H4</option>
+                                    <option selected>Văn bản</option>
+                                </select>
+                                <select class="ql-size" title="Cỡ chữ">
+                                    <option value="small">Nhỏ</option>
+                                    <option selected>Thường</option>
+                                    <option value="large">Lớn</option>
+                                    <option value="huge">Rất lớn</option>
+                                </select>
+                                <select class="ql-font" title="Kiểu font">
+                                    <option selected>Mặc định</option>
+                                    <option value="serif">Serif</option>
+                                    <option value="monospace">Monospace</option>
+                                </select>
+                            </span>
+                            <span class="ql-formats">
+                                <button type="button" class="ql-bold" title="In đậm (Ctrl+B)"></button>
+                                <button type="button" class="ql-italic" title="In nghiêng (Ctrl+I)"></button>
+                                <button type="button" class="ql-underline" title="Gạch chân (Ctrl+U)"></button>
+                                <button type="button" class="ql-strike" title="Gạch ngang chữ"></button>
+                            </span>
+                            <span class="ql-formats">
+                                <select class="ql-color" title="Màu chữ"></select>
+                                <select class="ql-background" title="Màu nền chữ"></select>
+                            </span>
+                            <span class="ql-formats">
+                                <button type="button" class="ql-list" value="ordered" title="Danh sách đánh số"></button>
+                                <button type="button" class="ql-list" value="bullet" title="Danh sách gạch đầu dòng"></button>
+                                <button type="button" class="ql-indent" value="-1" title="Giảm thụt lề"></button>
+                                <button type="button" class="ql-indent" value="+1" title="Tăng thụt lề"></button>
+                                <select class="ql-align" title="Căn lề"></select>
+                            </span>
+                            <span class="ql-formats">
+                                <button type="button" class="ql-blockquote" title="Trích dẫn"></button>
+                                <button type="button" class="ql-code-block" title="Khối mã code"></button>
+                                <button type="button" class="ql-script" value="sub" title="Chỉ số dưới"></button>
+                                <button type="button" class="ql-script" value="super" title="Chỉ số trên"></button>
+                            </span>
+                            <span class="ql-formats">
+                                <button type="button" class="ql-link" title="Chèn liên kết"></button>
+                                <button type="button" class="ql-image" title="Chèn ảnh từ thư viện Media"></button>
+                                <button type="button" class="ql-clean" title="Xóa định dạng"></button>
+                            </span>
+                            <span class="ql-formats cms-rte-extra-actions">
+                                <button type="button" class="cms-rte-extra-btn" id="rteInsertTableBtn" title="Chèn bảng 3x3">+ Bảng</button>
+                                <button type="button" class="cms-rte-extra-btn" id="rteToggleSourceBtn" title="Chuyển chế độ mã HTML">&lt;/&gt; HTML</button>
+                            </span>
                         </div>
-                        <div class="cms-rte-surface" id="rteSurface" contenteditable="true" aria-label="Nội dung bài viết"></div>
+                        <div class="cms-rte-quill-host" id="quillEditor" aria-label="Nội dung bài viết"></div>
                         <textarea class="cms-rte-source" id="rteSource" hidden aria-label="Mã nguồn HTML bài viết"></textarea>
                     </div>
                 </section>
@@ -186,6 +217,7 @@
 <script src="../assets/js/core/repositories.js" defer></script>
 <script src="../assets/js/core/ui.js" defer></script>
 <script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js" defer></script>
 <script src="../assets/js/cms/editor.js" defer></script>
 </body>
 </html>

@@ -591,6 +591,26 @@ body.edu-modal-open {
 .edu-preview-content th,
 .edu-preview-content td { border: 1px solid #E2E8F0; padding: 0.55rem 0.75rem; text-align: left; }
 .edu-preview-content th { background: #F8FAFC; font-weight: 600; }
+.edu-preview-content .ql-align-center { text-align: center; }
+.edu-preview-content .ql-align-right { text-align: right; }
+.edu-preview-content .ql-align-justify { text-align: justify; }
+.edu-preview-content .ql-size-small { font-size: 0.84em; }
+.edu-preview-content .ql-size-large { font-size: 1.32em; }
+.edu-preview-content .ql-size-huge { font-size: 1.75em; }
+.edu-preview-content .ql-font-serif { font-family: Georgia, Cambria, "Times New Roman", serif; }
+.edu-preview-content .ql-font-monospace { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.edu-preview-content .ql-indent-1 { padding-left: 2em; }
+.edu-preview-content .ql-indent-2 { padding-left: 4em; }
+.edu-preview-content .ql-indent-3 { padding-left: 6em; }
+.edu-preview-content .ql-indent-4 { padding-left: 8em; }
+.edu-preview-content pre {
+    background: #0F172A;
+    color: #E2E8F0;
+    padding: 0.9rem 1.15rem;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
 
 /* ==================== EMPTY, LOADING & ERROR STATES ==================== */
 .edu-state-box {

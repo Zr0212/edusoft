@@ -1,8 +1,8 @@
 /**
  * EduSoft Blog CMS - Post Editor Controller (Create & Edit ?id=)
- * Built with native contenteditable + Selection API, Media Picker integration,
- * HTML source mode toggle, tag autocomplete/quick-create, SEO live preview,
- * 30s auto-save draft recovery, and beforeunload protection.
+ * Powered by Quill 2 Snow with Media Picker integration, HTML source toggle,
+ * tag autocomplete/quick-create, SEO live preview, 30s auto-save draft recovery,
+ * and beforeunload protection.
  */
 (function initCmsEditorPage() {
     'use strict';
@@ -24,65 +24,61 @@
         categories: [],
         allTags: [],
         selectedTagIds: new Set(),
-        savedRange: null
+        quill: null,
+        pendingHtml: ''
     };
-
-    function saveSelection(surface) {
-        const sel = window.getSelection();
-        if (sel && sel.rangeCount > 0 && surface.contains(sel.anchorNode)) {
-            state.savedRange = sel.getRangeAt(0).cloneRange();
-        }
-    }
-
-    function restoreSelection(surface) {
-        surface.focus();
-        if (state.savedRange) {
-            const sel = window.getSelection();
-            sel.removeAllRanges();
-            sel.addRange(state.savedRange);
-        }
-    }
-
-    function insertHtmlAtSelection(surface, html) {
-        restoreSelection(surface);
-        const sel = window.getSelection();
-        if (sel && sel.rangeCount > 0) {
-            const range = sel.getRangeAt(0);
-            range.deleteContents();
-            const frag = range.createContextualFragment(html);
-            const lastNode = frag.lastChild;
-            range.insertNode(frag);
-            if (lastNode) {
-                range.setStartAfter(lastNode);
-                range.collapse(true);
-                sel.removeAllRanges();
-                sel.addRange(range);
-            }
-        } else {
-            surface.insertAdjacentHTML('beforeend', html);
-        }
-        markDirty();
-    }
 
     function markDirty() {
         state.isDirty = true;
     }
 
+    function normalizeAssetPathsForEditor(html) {
+        return String(html || '').replace(/(\ssrc=["'])assets\//gi, '$1../assets/');
+    }
+
+    function normalizeAssetPathsForStorage(html) {
+        return String(html || '').replace(/(\ssrc=["'])(?:\.\.\/|\.\/)+assets\//gi, '$1assets/');
+    }
+
     function getEditorHtml() {
-        const surface = document.getElementById('rteSurface');
+        const host = document.getElementById('quillEditor');
         const source = document.getElementById('rteSource');
         if (state.sourceMode && source) {
-            return Utils.sanitizeHtml(source.value);
+            return Utils.sanitizeHtml(normalizeAssetPathsForStorage(source.value));
         }
-        return Utils.sanitizeHtml(surface ? surface.innerHTML : '');
+        if (state.quill) {
+            const plainText = state.quill.getText().trim();
+            const hasRichEmbeds = Boolean(state.quill.root.querySelector('img, table, hr'));
+            if (!plainText && !hasRichEmbeds) return '';
+            const rawHtml = typeof state.quill.getSemanticHTML === 'function'
+                ? state.quill.getSemanticHTML()
+                : state.quill.root.innerHTML;
+            return Utils.sanitizeHtml(normalizeAssetPathsForStorage(rawHtml));
+        }
+        return Utils.sanitizeHtml(normalizeAssetPathsForStorage(host ? host.innerHTML : state.pendingHtml));
     }
 
     function setEditorHtml(html) {
-        const clean = Utils.sanitizeHtml(html || '');
-        const surface = document.getElementById('rteSurface');
+        const clean = Utils.sanitizeHtml(normalizeAssetPathsForStorage(html || ''));
+        state.pendingHtml = clean;
+
         const source = document.getElementById('rteSource');
-        if (surface) surface.innerHTML = clean;
         if (source) source.value = clean;
+
+        const editorReady = normalizeAssetPathsForEditor(clean);
+        if (state.quill) {
+            if (!editorReady) {
+                state.quill.setContents([], 'silent');
+            } else {
+                state.quill.clipboard.dangerouslyPasteHTML(editorReady, 'silent');
+            }
+            return;
+        }
+
+        const host = document.getElementById('quillEditor');
+        if (host && host.isContentEditable) {
+            host.innerHTML = editorReady;
+        }
     }
 
     function updateCountersAndSerp() {
@@ -203,9 +199,9 @@
         };
     }
 
-    function openInsertLinkModal(surface) {
-        saveSelection(surface);
-        const selText = window.getSelection() ? window.getSelection().toString() : '';
+    function openInsertLinkModal(quill) {
+        const range = quill.getSelection(true) || { index: Math.max(0, quill.getLength() - 1), length: 0 };
+        const selText = range.length > 0 ? quill.getText(range.index, range.length) : '';
 
         const formNode = document.createElement('div');
         formNode.innerHTML = `
@@ -238,95 +234,145 @@
                 return;
             }
             modal.close(true);
-            insertHtmlAtSelection(
-                surface,
-                `<a href="${Utils.escapeHtml(url)}">${Utils.escapeHtml(label)}</a> `
-            );
+            if (range.length > 0 && label === selText) {
+                quill.setSelection(range.index, range.length, 'silent');
+                quill.format('link', url, 'user');
+            } else {
+                if (range.length > 0) {
+                    quill.deleteText(range.index, range.length, 'user');
+                }
+                quill.insertText(range.index, label, 'link', url, 'user');
+                quill.setSelection(range.index + label.length, 0, 'silent');
+            }
+            markDirty();
         });
     }
 
     function bindRichTextEditor() {
-        const surface = document.getElementById('rteSurface');
+        const host = document.getElementById('quillEditor');
         const source = document.getElementById('rteSource');
         const toolbar = document.getElementById('rteToolbar');
-        if (!surface || !source || !toolbar) return;
+        const toggleSourceBtn = document.getElementById('rteToggleSourceBtn');
+        const insertTableBtn = document.getElementById('rteInsertTableBtn');
+        if (!host || !source || !toolbar) return;
 
-        surface.addEventListener('input', markDirty);
-        surface.addEventListener('keyup', () => saveSelection(surface));
-        surface.addEventListener('mouseup', () => saveSelection(surface));
         source.addEventListener('input', markDirty);
 
-        toolbar.addEventListener('click', async (e) => {
-            const btn = e.target.closest('[data-cmd]');
-            if (!btn) return;
-            const cmd = btn.getAttribute('data-cmd');
+        if (typeof window.Quill !== 'function') {
+            host.contentEditable = 'true';
+            host.classList.add('cms-rte-surface');
+            if (state.pendingHtml) {
+                host.innerHTML = normalizeAssetPathsForEditor(state.pendingHtml);
+            }
+            host.addEventListener('input', markDirty);
+            if (toggleSourceBtn) {
+                toggleSourceBtn.addEventListener('click', () => {
+                    state.sourceMode = !state.sourceMode;
+                    toggleSourceBtn.classList.toggle('is-active', state.sourceMode);
+                    if (state.sourceMode) {
+                        source.value = Utils.sanitizeHtml(normalizeAssetPathsForStorage(host.innerHTML));
+                        host.hidden = true;
+                        source.hidden = false;
+                        source.focus();
+                    } else {
+                        host.innerHTML = normalizeAssetPathsForEditor(Utils.sanitizeHtml(source.value));
+                        source.hidden = true;
+                        host.hidden = false;
+                        host.focus();
+                    }
+                });
+            }
+            UI.toast({ type: 'warning', message: 'Không tải được thư viện Quill 2, đang dùng chế độ soạn thảo cơ bản.' });
+            return;
+        }
 
-            if (cmd === 'toggleSource') {
-                state.sourceMode = !state.sourceMode;
-                btn.classList.toggle('is-active', state.sourceMode);
+        const quill = new window.Quill(host, {
+            theme: 'snow',
+            placeholder: 'Bắt đầu viết nội dung bài viết tại đây...',
+            modules: {
+                table: true,
+                toolbar: {
+                    container: '#rteToolbar',
+                    handlers: {
+                        image: async () => {
+                            if (state.sourceMode) {
+                                UI.toast({ type: 'warning', message: 'Hãy tắt chế độ HTML để chèn ảnh từ Media.' });
+                                return;
+                            }
+                            const range = quill.getSelection(true) || { index: Math.max(0, quill.getLength() - 1), length: 0 };
+                            const media = await UI.pickMedia({ multiple: false });
+                            if (!media) return;
+                            const resolved = Utils.resolveAssetUrl(media.url, '../');
+                            quill.insertEmbed(range.index, 'image', resolved, 'user');
+                            quill.setSelection(range.index + 1, 0, 'user');
+                            markDirty();
+                        },
+                        link: () => {
+                            if (state.sourceMode) {
+                                UI.toast({ type: 'warning', message: 'Hãy tắt chế độ HTML để chèn liên kết.' });
+                                return;
+                            }
+                            openInsertLinkModal(quill);
+                        }
+                    }
+                }
+            }
+        });
+
+        state.quill = quill;
+        if (state.pendingHtml) {
+            setEditorHtml(state.pendingHtml);
+        }
+
+        quill.on('text-change', (_delta, _oldDelta, sourceName) => {
+            if (sourceName === 'user') {
+                markDirty();
+            }
+        });
+
+        if (insertTableBtn) {
+            insertTableBtn.addEventListener('click', () => {
                 if (state.sourceMode) {
-                    source.value = Utils.sanitizeHtml(surface.innerHTML);
-                    surface.hidden = true;
+                    UI.toast({ type: 'warning', message: 'Hãy tắt chế độ HTML để chèn bảng.' });
+                    return;
+                }
+                const tableMod = quill.getModule('table');
+                if (tableMod && typeof tableMod.insertTable === 'function') {
+                    quill.focus();
+                    tableMod.insertTable(3, 3);
+                    markDirty();
+                } else {
+                    const range = quill.getSelection(true) || { index: Math.max(0, quill.getLength() - 1) };
+                    quill.clipboard.dangerouslyPasteHTML(
+                        range.index,
+                        '<table><thead><tr><th>Tiêu chí</th><th>Mô tả</th><th>Ghi chú</th></tr></thead><tbody><tr><td>Mục 1</td><td>Nội dung 1</td><td>—</td></tr></tbody></table><p><br></p>',
+                        'user'
+                    );
+                    markDirty();
+                }
+            });
+        }
+
+        if (toggleSourceBtn) {
+            toggleSourceBtn.addEventListener('click', () => {
+                if (!state.sourceMode) {
+                    source.value = getEditorHtml();
+                    state.sourceMode = true;
+                    toggleSourceBtn.classList.add('is-active');
+                    host.hidden = true;
                     source.hidden = false;
                     source.focus();
                 } else {
-                    surface.innerHTML = Utils.sanitizeHtml(source.value);
+                    const restored = Utils.sanitizeHtml(normalizeAssetPathsForStorage(source.value));
+                    state.sourceMode = false;
+                    toggleSourceBtn.classList.remove('is-active');
+                    setEditorHtml(restored);
                     source.hidden = true;
-                    surface.hidden = false;
-                    surface.focus();
+                    host.hidden = false;
+                    quill.focus();
                 }
-                return;
-            }
-
-            if (state.sourceMode) {
-                UI.toast({ type: 'warning', message: 'Hãy tắt chế độ HTML để dùng thanh công cụ định dạng.' });
-                return;
-            }
-
-            if (cmd === 'insertImage') {
-                saveSelection(surface);
-                const media = await UI.pickMedia({ multiple: false });
-                if (media) {
-                    const resolved = Utils.resolveAssetUrl(media.url, '../');
-                    const alt = media.alt || media.name || '';
-                    insertHtmlAtSelection(
-                        surface,
-                        `<figure><img src="${Utils.escapeHtml(resolved)}" alt="${Utils.escapeHtml(alt)}"><figcaption>${Utils.escapeHtml(alt)}</figcaption></figure><p><br></p>`
-                    );
-                }
-                return;
-            }
-
-            if (cmd === 'createLink') {
-                openInsertLinkModal(surface);
-                return;
-            }
-
-            if (cmd === 'insertTable') {
-                insertHtmlAtSelection(
-                    surface,
-                    `<table><thead><tr><th>Tiêu chí</th><th>Mô tả</th><th>Ghi chú</th></tr></thead><tbody><tr><td>Mục 1</td><td>Nội dung 1</td><td>—</td></tr><tr><td>Mục 2</td><td>Nội dung 2</td><td>—</td></tr></tbody></table><p><br></p>`
-                );
-                return;
-            }
-
-            if (cmd === 'insertCode') {
-                const text = window.getSelection().toString() || 'console.log("Edusoft");';
-                insertHtmlAtSelection(surface, `<pre><code>${Utils.escapeHtml(text)}</code></pre><p><br></p>`);
-                return;
-            }
-
-            restoreSelection(surface);
-            const blockCmds = { h2: '<h2>', h3: '<h3>', p: '<p>', blockquote: '<blockquote>' };
-            if (blockCmds[cmd]) {
-                document.execCommand('formatBlock', false, blockCmds[cmd]);
-            } else if (cmd === 'hr') {
-                document.execCommand('insertHorizontalRule', false, null);
-            } else {
-                document.execCommand(cmd, false, null);
-            }
-            markDirty();
-        });
+            });
+        }
     }
 
     function getAutosaveKey() {

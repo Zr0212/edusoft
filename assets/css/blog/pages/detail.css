@@ -142,6 +142,21 @@
     font-style: italic;
 }
 
+/* Quill 2 Rich Text formatting support */
+.article-body-prose .ql-align-center { text-align: center; }
+.article-body-prose .ql-align-right { text-align: right; }
+.article-body-prose .ql-align-justify { text-align: justify; }
+.article-body-prose .ql-size-small { font-size: 0.84em; }
+.article-body-prose .ql-size-large { font-size: 1.32em; }
+.article-body-prose .ql-size-huge { font-size: 1.75em; }
+.article-body-prose .ql-font-serif { font-family: Georgia, Cambria, "Times New Roman", serif; }
+.article-body-prose .ql-font-monospace { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.article-body-prose .ql-indent-1 { padding-left: 2em; }
+.article-body-prose .ql-indent-2 { padding-left: 4em; }
+.article-body-prose .ql-indent-3 { padding-left: 6em; }
+.article-body-prose .ql-indent-4 { padding-left: 8em; }
+.article-body-prose h4 { font-size: 1.05rem; font-weight: 700; color: #0F172A; margin: 1.25rem 0 0.5rem; }
+
 .article-body-prose pre {
     background: #0F172A;
     color: #E2E8F0;

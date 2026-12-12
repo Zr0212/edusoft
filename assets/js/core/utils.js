@@ -7,9 +7,9 @@
     'use strict';
 
     const ALLOWED_HTML_TAGS = new Set([
-        'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'blockquote',
-        'pre', 'code', 'strong', 'em', 'u', 'a', 'img',
-        'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td',
+        'p', 'h1', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'blockquote',
+        'pre', 'code', 'strong', 'em', 'u', 's', 'sub', 'sup', 'span', 'mark',
+        'a', 'img', 'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td',
         'hr', 'br'
     ]);
 
@@ -19,6 +19,33 @@
     ]);
 
     const VOID_TAGS = new Set(['img', 'hr', 'br']);
+    const INLINE_STYLE_TAGS = new Set(['span', 'strong', 'em', 'u', 's', 'mark', 'sub', 'sup']);
+    const QUILL_CLASS_RE = /^ql-(align-(center|right|justify|left)|indent-[1-8]|size-(small|large|huge)|font-(serif|monospace))$/;
+    const SAFE_CSS_COLOR_RE = /^(#[0-9a-f]{3,8}|rgb\(\s*\d{1,3}\s*,\s*\d{1,3}\s*,\s*\d{1,3}\s*\)|rgba\(\s*\d{1,3}\s*,\s*\d{1,3}\s*,\s*\d{1,3}\s*,\s*(0|1|0?\.\d+)\s*\)|hsl\(\s*\d{1,3}\s*,\s*\d{1,3}%\s*,\s*\d{1,3}%\s*\)|hsla\(\s*\d{1,3}\s*,\s*\d{1,3}%\s*,\s*\d{1,3}%\s*,\s*(0|1|0?\.\d+)\s*\)|[a-z]{3,20})$/i;
+
+    function sanitizeClassList(rawClass) {
+        if (!rawClass) return '';
+        return String(rawClass)
+            .split(/\s+/)
+            .map((cls) => cls.trim())
+            .filter((cls) => QUILL_CLASS_RE.test(cls))
+            .join(' ');
+    }
+
+    function sanitizeInlineStyle(rawStyle, tag) {
+        if (!rawStyle || !INLINE_STYLE_TAGS.has(tag)) return '';
+        const safeDecls = [];
+        String(rawStyle).split(';').forEach((decl) => {
+            const colonIdx = decl.indexOf(':');
+            if (colonIdx === -1) return;
+            const prop = decl.slice(0, colonIdx).trim().toLowerCase();
+            const val = decl.slice(colonIdx + 1).trim();
+            if ((prop === 'color' || prop === 'background-color') && SAFE_CSS_COLOR_RE.test(val)) {
+                safeDecls.push(`${prop}: ${val}`);
+            }
+        });
+        return safeDecls.join('; ');
+    }
 
     /**
      * Remove Vietnamese diacritics while keeping spaces and casing/original structure or lowercasing.
@@ -149,6 +176,12 @@
 
             const el = doc.createElement(normalizedTag);
 
+            const cleanClass = sanitizeClassList(node.getAttribute('class'));
+            if (cleanClass) el.setAttribute('class', cleanClass);
+
+            const cleanStyle = sanitizeInlineStyle(node.getAttribute('style'), normalizedTag);
+            if (cleanStyle) el.setAttribute('style', cleanStyle);
+
             if (normalizedTag === 'a') {
                 const rawHref = (node.getAttribute('href') || '').trim();
                 if (isSafeUrl(rawHref, 'a')) {
@@ -218,16 +251,24 @@
                 return VOID_TAGS.has(tag) ? '' : `</${tag}>`;
             }
 
+            const classMatch = attrs.match(/\bclass\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
+            const cleanClass = sanitizeClassList(classMatch ? (classMatch[1] ?? classMatch[2] ?? '') : '');
+            const classAttr = cleanClass ? ` class="${escapeHtml(cleanClass)}"` : '';
+
+            const styleMatch = attrs.match(/\bstyle\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
+            const cleanStyle = sanitizeInlineStyle(styleMatch ? (styleMatch[1] ?? styleMatch[2] ?? '') : '', tag);
+            const styleAttr = cleanStyle ? ` style="${escapeHtml(cleanStyle)}"` : '';
+
             if (tag === 'a') {
                 const hrefMatch = attrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
                 const rawHref = hrefMatch ? (hrefMatch[1] ?? hrefMatch[2] ?? hrefMatch[3] ?? '').trim() : '';
                 if (!isSafeUrl(rawHref, 'a')) {
-                    return '<a>';
+                    return `<a${classAttr}>`;
                 }
                 const titleMatch = attrs.match(/\btitle\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
                 const titleAttr = titleMatch ? ` title="${escapeHtml(titleMatch[1] ?? titleMatch[2] ?? '')}"` : '';
                 const extAttr = isExternalHttpUrl(rawHref) ? ' target="_blank" rel="noopener noreferrer"' : '';
-                return `<a href="${escapeHtml(rawHref)}"${titleAttr}${extAttr}>`;
+                return `<a href="${escapeHtml(rawHref)}"${titleAttr}${extAttr}${classAttr}>`;
             }
 
             if (tag === 'img') {
@@ -241,7 +282,7 @@
                 return `<img src="${escapeHtml(rawSrc)}" alt="${escapeHtml(altVal)}" loading="lazy" decoding="async">`;
             }
 
-            return `<${tag}>`;
+            return `<${tag}${classAttr}${styleAttr}>`;
         });
     }
 
