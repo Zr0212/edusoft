@@ -1,0 +1,1720 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "c1",
+      "slug": "chuyen-doi-so",
+      "name": "Chuyển đổi số",
+      "description": "Chiến lược, lộ trình và kinh nghiệm chuyển đổi số toàn diện cho tổ chức giáo dục.",
+      "color": "#0072FF",
+      "order": 1
+    },
+    {
+      "id": "c2",
+      "slug": "van-hanh-so-tu-dong-hoa",
+      "name": "Vận hành Số & Tự động hóa",
+      "description": "Chuẩn hóa quy trình, giảm thao tác thủ công và nâng cao năng suất vận hành.",
+      "color": "#00B9FF",
+      "order": 2
+    },
+    {
+      "id": "c3",
+      "slug": "quan-tri-thong-minh",
+      "name": "Quản trị Thông minh",
+      "description": "Ra quyết định dựa trên dữ liệu thực với hệ thống đo lường và báo cáo tập trung.",
+      "color": "#7C3AED",
+      "order": 3
+    },
+    {
+      "id": "c4",
+      "slug": "e-learning",
+      "name": "E-Learning",
+      "description": "Lớp học số, khóa học trực tuyến và phương pháp giữ vững chất lượng đào tạo từ xa.",
+      "color": "#10B981",
+      "order": 4
+    },
+    {
+      "id": "c5",
+      "slug": "cong-nghe-giao-duc",
+      "name": "Công nghệ Giáo dục",
+      "description": "Xu hướng và ứng dụng công nghệ giúp nâng tầm trải nghiệm dạy, học và quản lý.",
+      "color": "#F59E0B",
+      "order": 5
+    },
+    {
+      "id": "c6",
+      "slug": "ban-tin-edusoft",
+      "name": "Bản tin Edusoft",
+      "description": "Cập nhật sản phẩm, câu chuyện thành công và tin tức mới nhất từ Edusoft.",
+      "color": "#EF4444",
+      "order": 6
+    }
+  ],
+  "tags": [
+    {
+      "id": "t1",
+      "name": "Chuyển đổi số",
+      "slug": "chuyen-doi-so"
+    },
+    {
+      "id": "t2",
+      "name": "Dữ liệu",
+      "slug": "du-lieu"
+    },
+    {
+      "id": "t3",
+      "name": "Tự động hóa",
+      "slug": "tu-dong-hoa"
+    },
+    {
+      "id": "t4",
+      "name": "E-Learning",
+      "slug": "e-learning"
+    },
+    {
+      "id": "t5",
+      "name": "LMS",
+      "slug": "lms"
+    },
+    {
+      "id": "t6",
+      "name": "Khảo thí",
+      "slug": "khao-thi"
+    },
+    {
+      "id": "t7",
+      "name": "Quản trị đào tạo",
+      "slug": "quan-tri-dao-tao"
+    },
+    {
+      "id": "t8",
+      "name": "AI trong giáo dục",
+      "slug": "ai-trong-giao-duc"
+    },
+    {
+      "id": "t9",
+      "name": "Bảo mật",
+      "slug": "bao-mat"
+    },
+    {
+      "id": "t10",
+      "name": "Hạ tầng số",
+      "slug": "ha-tang-so"
+    },
+    {
+      "id": "t11",
+      "name": "Ứng dụng di động",
+      "slug": "ung-dung-di-dong"
+    },
+    {
+      "id": "t12",
+      "name": "Trải nghiệm người học",
+      "slug": "trai-nghiem-nguoi-hoc"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "name": "cover-01.svg",
+      "url": "assets/images/blog/cover-01.svg",
+      "type": "image/svg+xml",
+      "size": 807,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 01",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-02T01:00:00.000Z"
+    },
+    {
+      "id": "m2",
+      "name": "cover-02.svg",
+      "url": "assets/images/blog/cover-02.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 02",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-03T01:00:00.000Z"
+    },
+    {
+      "id": "m3",
+      "name": "cover-03.svg",
+      "url": "assets/images/blog/cover-03.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 03",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-04T01:00:00.000Z"
+    },
+    {
+      "id": "m4",
+      "name": "cover-04.svg",
+      "url": "assets/images/blog/cover-04.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 04",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-05T01:00:00.000Z"
+    },
+    {
+      "id": "m5",
+      "name": "cover-05.svg",
+      "url": "assets/images/blog/cover-05.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 05",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-06T01:00:00.000Z"
+    },
+    {
+      "id": "m6",
+      "name": "cover-06.svg",
+      "url": "assets/images/blog/cover-06.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 06",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-07T01:00:00.000Z"
+    },
+    {
+      "id": "m7",
+      "name": "cover-07.svg",
+      "url": "assets/images/blog/cover-07.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 07",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-08T01:00:00.000Z"
+    },
+    {
+      "id": "m8",
+      "name": "cover-08.svg",
+      "url": "assets/images/blog/cover-08.svg",
+      "type": "image/svg+xml",
+      "size": 806,
+      "width": 1200,
+      "height": 675,
+      "alt": "Ảnh bìa mẫu 08",
+      "uploadedBy": "u1",
+      "createdAt": "2026-06-09T01:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Minh Hoàng",
+      "email": "admin@edusoft.vn",
+      "passwordHash": "37018d26fd6eca2ca66a4794cb0bd83eb6f4d2993c1512cd204490358b8dba51",
+      "roleId": "admin",
+      "status": "active",
+      "avatar": "assets/images/blog/avatar-1.svg",
+      "bio": "Quản trị viên nội dung Edusoft Blog.",
+      "lastLoginAt": "2026-12-11T09:15:00+07:00",
+      "createdAt": "2026-06-01T08:00:00+07:00"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thu Hà",
+      "email": "editor@edusoft.vn",
+      "passwordHash": "fbec71a217f00eda4b82665071e96efd1bcc8211ce0918ac5e9ee50fb8194297",
+      "roleId": "editor",
+      "status": "active",
+      "avatar": "assets/images/blog/avatar-2.svg",
+      "bio": "Biên tập viên phụ trách chuyên mục Chuyển đổi số.",
+      "lastLoginAt": "2026-12-11T09:15:00+07:00",
+      "createdAt": "2026-06-01T08:00:00+07:00"
+    },
+    {
+      "id": "u3",
+      "name": "Lê Quang Huy",
+      "email": "author@edusoft.vn",
+      "passwordHash": "26aafabfa57ecd7811af6b9a0a200d90919992e97c11d888d90c0c6008f9c4dd",
+      "roleId": "author",
+      "status": "active",
+      "avatar": "assets/images/blog/avatar-3.svg",
+      "bio": "Chuyên viên tư vấn giải pháp quản trị đào tạo.",
+      "lastLoginAt": "2026-12-11T09:15:00+07:00",
+      "createdAt": "2026-06-01T08:00:00+07:00"
+    },
+    {
+      "id": "u4",
+      "name": "Phạm Ngọc Anh",
+      "email": "contributor@edusoft.vn",
+      "passwordHash": "99773320442f77c4971b199a959e9b2768c2eda04e3b6d354bb340fe40de7e30",
+      "roleId": "contributor",
+      "status": "active",
+      "avatar": "assets/images/blog/avatar-4.svg",
+      "bio": "Cộng tác viên viết về E-Learning.",
+      "lastLoginAt": "2026-12-11T09:15:00+07:00",
+      "createdAt": "2026-06-01T08:00:00+07:00"
+    },
+    {
+      "id": "u5",
+      "name": "Vũ Thanh Tùng",
+      "email": "thanhtung@edusoft.vn",
+      "passwordHash": "0645edbaf2209e7b8a9c0a92d4cfc74b13120516d564d3a500641b3b9f0e0eaa",
+      "roleId": "author",
+      "status": "locked",
+      "avatar": "assets/images/blog/avatar-5.svg",
+      "bio": "Tác giả (tài khoản đang bị khóa).",
+      "lastLoginAt": null,
+      "createdAt": "2026-06-01T08:00:00+07:00"
+    }
+  ],
+  "roles": [
+    {
+      "id": "admin",
+      "name": "Quản trị viên",
+      "permissions": [
+        "dashboard.view",
+        "stats.view_all",
+        "stats.view_own",
+        "posts.create",
+        "posts.edit_own",
+        "posts.edit_any",
+        "posts.delete_own",
+        "posts.delete_any",
+        "posts.publish",
+        "taxonomy.manage",
+        "media.upload",
+        "media.delete",
+        "comments.moderate",
+        "users.manage",
+        "settings.manage"
+      ],
+      "locked": true,
+      "description": "Toàn quyền hệ thống."
+    },
+    {
+      "id": "editor",
+      "name": "Biên tập viên",
+      "permissions": [
+        "dashboard.view",
+        "stats.view_all",
+        "posts.create",
+        "posts.edit_own",
+        "posts.edit_any",
+        "posts.delete_own",
+        "posts.delete_any",
+        "posts.publish",
+        "taxonomy.manage",
+        "media.upload",
+        "media.delete",
+        "comments.moderate"
+      ],
+      "locked": false,
+      "description": "Biên tập và duyệt nội dung của mọi tác giả."
+    },
+    {
+      "id": "author",
+      "name": "Tác giả",
+      "permissions": [
+        "dashboard.view",
+        "stats.view_own",
+        "posts.create",
+        "posts.edit_own",
+        "posts.delete_own",
+        "posts.publish",
+        "media.upload"
+      ],
+      "locked": false,
+      "description": "Tự viết và xuất bản bài của mình."
+    },
+    {
+      "id": "contributor",
+      "name": "Cộng tác viên",
+      "permissions": [
+        "posts.create",
+        "posts.edit_own",
+        "posts.delete_own"
+      ],
+      "locked": false,
+      "description": "Chỉ soạn bản nháp, chờ duyệt."
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "slug": "nhip-dap-ky-nguyen-so",
+      "title": "Nhịp đập Kỷ nguyên Số",
+      "excerpt": "Toàn cảnh chuyển động công nghệ, chính sách số hóa và những bước tiến đột phá trong vận hành doanh nghiệp và giáo dục",
+      "contentHtml": "<p>Toàn cảnh chuyển động công nghệ, chính sách số hóa và những bước tiến đột phá trong vận hành doanh nghiệp và giáo dục.</p><h2>Bối cảnh và thách thức</h2><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><figure><img src=\"assets/images/blog/cover-04.svg\" alt=\"Minh họa cho bài viết Nhịp đập Kỷ nguyên Số\"><figcaption>Hình minh họa: Nhịp đập Kỷ nguyên Số</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Một nền tảng tích hợp giúp thống nhất dữ liệu từ tuyển sinh, đào tạo, khảo thí đến chăm sóc người học trên cùng một hệ thống.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m1",
+      "categoryId": "c1",
+      "tagIds": [
+        "t1",
+        "t10"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-12-10T01:30:00.000Z",
+      "createdAt": "2026-12-08T01:30:00.000Z",
+      "updatedAt": "2026-12-10T02:30:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": true,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1950
+    },
+    {
+      "id": "p2",
+      "slug": "tu-van-phong-truyen-thong-den-khong-gian-lam-viec-so",
+      "title": "Từ Văn phòng Truyền thống đến Không gian Làm việc Số",
+      "excerpt": "Bí quyết đồng bộ dữ liệu, số hóa văn thư lưu trữ và kết nối liền mạch mọi phòng ban",
+      "contentHtml": "<p>Bí quyết đồng bộ dữ liệu, số hóa văn thư lưu trữ và kết nối liền mạch mọi phòng ban.</p><h2>Bối cảnh và thách thức</h2><p>Quy trình thiếu chuẩn hóa dẫn đến sai sót, chậm trễ phê duyệt và khó truy vết trách nhiệm khi có sự cố.</p><p>Các thao tác thủ công lặp đi lặp lại như nhập liệu, xếp lịch hay tổng hợp báo cáo tiêu tốn rất nhiều thời gian của đội ngũ vận hành.</p><figure><img src=\"assets/images/blog/cover-05.svg\" alt=\"Minh họa cho bài viết Từ Văn phòng Truyền thống đến Không gian Làm việc Số\"><figcaption>Hình minh họa: Từ Văn phòng Truyền thống đến Không gian Làm việc Số</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Luồng phê duyệt điện tử với thông báo tự động đảm bảo mọi yêu cầu được xử lý đúng hạn và có lịch sử minh bạch.</p><ul><li>Lập bản đồ quy trình hiện tại trước khi tự động hóa</li><li>Tự động hóa từng bước nhỏ rồi mới mở rộng</li><li>Thiết lập cảnh báo khi quy trình bị chậm</li><li>Đo thời gian xử lý trước và sau để chứng minh hiệu quả</li></ul><blockquote>Tự động hóa tốt nhất là loại bỏ việc không cần làm, rồi mới đến việc làm nhanh hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m2",
+      "categoryId": "c2",
+      "tagIds": [
+        "t1",
+        "t3"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-12-07T10:06:00.000Z",
+      "createdAt": "2026-12-05T10:06:00.000Z",
+      "updatedAt": "2026-12-07T11:06:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": true,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 3093
+    },
+    {
+      "id": "p3",
+      "slug": "cong-nghe-giao-duc-tu-thuc-tien-den-thanh-cong",
+      "title": "Công nghệ Giáo dục: Từ thực tiễn đến thành công",
+      "excerpt": "Chia sẻ kinh nghiệm triển khai thực tiễn, câu chuyện thành công và xu hướng số hóa mới nhất từ các cơ sở đào tạo",
+      "contentHtml": "<p>Chia sẻ kinh nghiệm triển khai thực tiễn, câu chuyện thành công và xu hướng số hóa mới nhất từ các cơ sở đào tạo.</p><h2>Bối cảnh và thách thức</h2><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><figure><img src=\"assets/images/blog/cover-06.svg\" alt=\"Minh họa cho bài viết Công nghệ Giáo dục: Từ thực tiễn đến thành công\"><figcaption>Hình minh họa: Công nghệ Giáo dục: Từ thực tiễn đến thành công</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Chọn công nghệ xuất phát từ nhu cầu thực tế của người dạy và người học sẽ giúp tỷ lệ sử dụng cao và bền vững.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m3",
+      "categoryId": "c5",
+      "tagIds": [
+        "t1",
+        "t7"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-12-04T18:42:00.000Z",
+      "createdAt": "2026-12-02T18:42:00.000Z",
+      "updatedAt": "2026-12-04T19:42:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": true,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2707
+    },
+    {
+      "id": "p4",
+      "slug": "phan-tich-du-lieu-la-gi-4-loai-6-buoc-quy-trinh-va-cong-cu-cho-doanh-nghiep",
+      "title": "Phân tích dữ liệu là gì? 4 loại, 6 bước quy trình và công cụ cho doanh nghiệp",
+      "excerpt": "Phân tích dữ liệu (data analysis) là quá trình thu thập, làm sạch, biến đổi và diễn giải dữ liệu để trả lời các câu hỏi kinh doanh",
+      "contentHtml": "<p>Phân tích dữ liệu (data analysis) là quá trình thu thập, làm sạch, biến đổi và diễn giải dữ liệu để trả lời các câu hỏi kinh doanh.</p><h2>Bối cảnh và thách thức</h2><p>Thiếu bộ chỉ số thống nhất khiến các đơn vị đánh giá hiệu quả theo những thước đo khác nhau.</p><p>Khi dữ liệu nằm rải rác ở nhiều nơi, người quản lý thường ra quyết định dựa trên cảm tính hoặc báo cáo đã lỗi thời.</p><figure><img src=\"assets/images/blog/cover-07.svg\" alt=\"Minh họa cho bài viết Phân tích dữ liệu là gì? 4 loại, 6 bước quy trình và công cụ cho doanh nghiệp\"><figcaption>Hình minh họa: Phân tích dữ liệu là gì? 4 loại, 6 bước quy trình và công cụ cho doanh nghiệp</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Bộ chỉ số được thống nhất từ đầu giúp so sánh công bằng giữa các đơn vị và theo dõi xu hướng theo kỳ.</p><ul><li>Xác định số ít chỉ số then chốt thay vì theo dõi mọi thứ</li><li>Cập nhật dữ liệu tự động để tránh báo cáo thủ công</li><li>Phân quyền xem dữ liệu theo vai trò</li><li>Gắn mỗi chỉ số với một người chịu trách nhiệm</li></ul><h3>Các loại phân tích dữ liệu phổ biến</h3><table><thead><tr><th>Loại phân tích</th><th>Câu hỏi trả lời</th><th>Ví dụ trong giáo dục</th></tr></thead><tbody><tr><td>Mô tả</td><td>Chuyện gì đã xảy ra?</td><td>Tỷ lệ sinh viên đạt điểm trên trung bình theo học kỳ</td></tr><tr><td>Chẩn đoán</td><td>Vì sao xảy ra?</td><td>Nguyên nhân tỷ lệ bỏ học tăng ở một ngành</td></tr><tr><td>Dự báo</td><td>Điều gì sẽ xảy ra?</td><td>Dự đoán nguy cơ trượt môn của người học</td></tr><tr><td>Đề xuất</td><td>Nên làm gì?</td><td>Gợi ý can thiệp học tập cho từng nhóm</td></tr></tbody></table><blockquote>Không đo lường được thì khó cải thiện, nhưng đo quá nhiều thì không còn biết cải thiện gì.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m4",
+      "categoryId": "c3",
+      "tagIds": [
+        "t2",
+        "t1"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-12-02T03:18:00.000Z",
+      "createdAt": "2026-11-30T03:18:00.000Z",
+      "updatedAt": "2026-12-02T04:18:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": true,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2081
+    },
+    {
+      "id": "p5",
+      "slug": "chuyen-doi-so-xu-huong-chien-luoc-va-lo-trinh-trien-khai-toan-dien",
+      "title": "Chuyển đổi số: Xu hướng chiến lược và lộ trình triển khai toàn diện",
+      "excerpt": "Cập nhật giải pháp công nghệ toàn diện từ quản lý đào tạo, khảo thí trực tuyến đến E-Learning tương tác",
+      "contentHtml": "<p>Cập nhật giải pháp công nghệ toàn diện từ quản lý đào tạo, khảo thí trực tuyến đến E-Learning tương tác.</p><h2>Bối cảnh và thách thức</h2><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><figure><img src=\"assets/images/blog/cover-08.svg\" alt=\"Minh họa cho bài viết Chuyển đổi số: Xu hướng chiến lược và lộ trình triển khai toàn diện\"><figcaption>Hình minh họa: Chuyển đổi số: Xu hướng chiến lược và lộ trình triển khai toàn diện</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Một nền tảng tích hợp giúp thống nhất dữ liệu từ tuyển sinh, đào tạo, khảo thí đến chăm sóc người học trên cùng một hệ thống.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m5",
+      "categoryId": "c1",
+      "tagIds": [
+        "t1",
+        "t4"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-11-29T15:54:00.000Z",
+      "createdAt": "2026-11-27T15:54:00.000Z",
+      "updatedAt": "2026-11-29T16:54:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": true,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2056
+    },
+    {
+      "id": "p6",
+      "slug": "van-hanh-so-tu-dong-hoa",
+      "title": "Vận hành Số & Tự động hóa",
+      "excerpt": "Giải pháp chuẩn hóa quy trình làm việc, giảm thiểu thao tác thủ công và nâng cao năng suất toàn hệ thống",
+      "contentHtml": "<p>Giải pháp chuẩn hóa quy trình làm việc, giảm thiểu thao tác thủ công và nâng cao năng suất toàn hệ thống.</p><h2>Bối cảnh và thách thức</h2><p>Quy trình thiếu chuẩn hóa dẫn đến sai sót, chậm trễ phê duyệt và khó truy vết trách nhiệm khi có sự cố.</p><p>Các thao tác thủ công lặp đi lặp lại như nhập liệu, xếp lịch hay tổng hợp báo cáo tiêu tốn rất nhiều thời gian của đội ngũ vận hành.</p><figure><img src=\"assets/images/blog/cover-01.svg\" alt=\"Minh họa cho bài viết Vận hành Số & Tự động hóa\"><figcaption>Hình minh họa: Vận hành Số & Tự động hóa</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Luồng phê duyệt điện tử với thông báo tự động đảm bảo mọi yêu cầu được xử lý đúng hạn và có lịch sử minh bạch.</p><ul><li>Lập bản đồ quy trình hiện tại trước khi tự động hóa</li><li>Tự động hóa từng bước nhỏ rồi mới mở rộng</li><li>Thiết lập cảnh báo khi quy trình bị chậm</li><li>Đo thời gian xử lý trước và sau để chứng minh hiệu quả</li></ul><blockquote>Tự động hóa tốt nhất là loại bỏ việc không cần làm, rồi mới đến việc làm nhanh hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m6",
+      "categoryId": "c2",
+      "tagIds": [
+        "t3",
+        "t7"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-11-27T00:30:00.000Z",
+      "createdAt": "2026-11-25T00:30:00.000Z",
+      "updatedAt": "2026-11-27T01:30:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1793
+    },
+    {
+      "id": "p7",
+      "slug": "quan-tri-thong-minh-dua-tren-du-lieu-thuc",
+      "title": "Quản trị Thông minh Dựa trên Dữ liệu Thực",
+      "excerpt": "Cập nhật công cụ đo lường hiệu suất, hệ thống báo cáo tập trung và phương pháp ra quyết định chính xác",
+      "contentHtml": "<p>Cập nhật công cụ đo lường hiệu suất, hệ thống báo cáo tập trung và phương pháp ra quyết định chính xác.</p><h2>Bối cảnh và thách thức</h2><p>Khi dữ liệu nằm rải rác ở nhiều nơi, người quản lý thường ra quyết định dựa trên cảm tính hoặc báo cáo đã lỗi thời.</p><p>Thiếu bộ chỉ số thống nhất khiến các đơn vị đánh giá hiệu quả theo những thước đo khác nhau.</p><figure><img src=\"assets/images/blog/cover-02.svg\" alt=\"Minh họa cho bài viết Quản trị Thông minh Dựa trên Dữ liệu Thực\"><figcaption>Hình minh họa: Quản trị Thông minh Dựa trên Dữ liệu Thực</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Hệ thống báo cáo tập trung cung cấp bức tranh theo thời gian thực để lãnh đạo nắm bắt tình hình và hành động kịp thời.</p><ul><li>Xác định số ít chỉ số then chốt thay vì theo dõi mọi thứ</li><li>Cập nhật dữ liệu tự động để tránh báo cáo thủ công</li><li>Phân quyền xem dữ liệu theo vai trò</li><li>Gắn mỗi chỉ số với một người chịu trách nhiệm</li></ul><blockquote>Không đo lường được thì khó cải thiện, nhưng đo quá nhiều thì không còn biết cải thiện gì.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m7",
+      "categoryId": "c3",
+      "tagIds": [
+        "t2",
+        "t7"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-11-24T09:06:00.000Z",
+      "createdAt": "2026-11-22T09:06:00.000Z",
+      "updatedAt": "2026-11-24T10:06:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1488
+    },
+    {
+      "id": "p8",
+      "slug": "chi-phi-nguon-luc-trong-ky-nguyen-so",
+      "title": "Chi phí & Nguồn lực trong Kỷ nguyên Số",
+      "excerpt": "Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư",
+      "contentHtml": "<p>Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư.</p><h2>Bối cảnh và thách thức</h2><p>Thiếu bộ chỉ số thống nhất khiến các đơn vị đánh giá hiệu quả theo những thước đo khác nhau.</p><p>Khi dữ liệu nằm rải rác ở nhiều nơi, người quản lý thường ra quyết định dựa trên cảm tính hoặc báo cáo đã lỗi thời.</p><figure><img src=\"assets/images/blog/cover-03.svg\" alt=\"Minh họa cho bài viết Chi phí & Nguồn lực trong Kỷ nguyên Số\"><figcaption>Hình minh họa: Chi phí & Nguồn lực trong Kỷ nguyên Số</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Bộ chỉ số được thống nhất từ đầu giúp so sánh công bằng giữa các đơn vị và theo dõi xu hướng theo kỳ.</p><ul><li>Xác định số ít chỉ số then chốt thay vì theo dõi mọi thứ</li><li>Cập nhật dữ liệu tự động để tránh báo cáo thủ công</li><li>Phân quyền xem dữ liệu theo vai trò</li><li>Gắn mỗi chỉ số với một người chịu trách nhiệm</li></ul><blockquote>Không đo lường được thì khó cải thiện, nhưng đo quá nhiều thì không còn biết cải thiện gì.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m8",
+      "categoryId": "c3",
+      "tagIds": [
+        "t1",
+        "t2"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-11-21T17:42:00.000Z",
+      "createdAt": "2026-11-19T17:42:00.000Z",
+      "updatedAt": "2026-11-21T18:42:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2122
+    },
+    {
+      "id": "p9",
+      "slug": "ban-tin-cong-nghe-giao-duc-edusoft",
+      "title": "Bản tin Công nghệ Giáo dục Edusoft",
+      "excerpt": "Chia sẻ kinh nghiệm triển khai thực tiễn, câu chuyện thành công và xu hướng số hóa mới nhất từ các cơ sở đào tạo",
+      "contentHtml": "<p>Chia sẻ kinh nghiệm triển khai thực tiễn, câu chuyện thành công và xu hướng số hóa mới nhất từ các cơ sở đào tạo.</p><h2>Bối cảnh và thách thức</h2><p>Các cơ sở đào tạo luôn tìm kiếm kinh nghiệm thực tiễn từ những đơn vị đã đi trước để rút ngắn thời gian triển khai.</p><p>Thông tin về sản phẩm và tính năng mới thường khó theo dõi nếu không có một kênh cập nhật tập trung.</p><figure><img src=\"assets/images/blog/cover-04.svg\" alt=\"Minh họa cho bài viết Bản tin Công nghệ Giáo dục Edusoft\"><figcaption>Hình minh họa: Bản tin Công nghệ Giáo dục Edusoft</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Bản tin tổng hợp các câu chuyện thành công, hướng dẫn triển khai và cập nhật sản phẩm mới nhất từ Edusoft.</p><ul><li>Cập nhật tính năng mới theo từng kỳ phát hành</li><li>Chia sẻ kinh nghiệm triển khai tại các đơn vị</li><li>Hướng dẫn thực hành ngắn gọn, dễ áp dụng</li><li>Thông báo lịch sự kiện và hội thảo sắp diễn ra</li></ul><blockquote>Học từ trải nghiệm của người đi trước luôn là cách nhanh nhất để tránh những con đường vòng.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m1",
+      "categoryId": "c6",
+      "tagIds": [
+        "t1",
+        "t5"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-11-19T06:18:00.000Z",
+      "createdAt": "2026-11-17T06:18:00.000Z",
+      "updatedAt": "2026-11-19T07:18:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2176
+    },
+    {
+      "id": "p10",
+      "slug": "ban-tin-ha-tang-so-bao-mat-du-lieu",
+      "title": "Bản tin Hạ tầng Số & Bảo mật Dữ liệu",
+      "excerpt": "Cập nhật tiêu chuẩn an toàn thông tin, giải pháp bảo vệ dữ liệu tập trung và vận hành hệ thống ổn định",
+      "contentHtml": "<p>Cập nhật tiêu chuẩn an toàn thông tin, giải pháp bảo vệ dữ liệu tập trung và vận hành hệ thống ổn định.</p><h2>Bối cảnh và thách thức</h2><p>Thông tin về sản phẩm và tính năng mới thường khó theo dõi nếu không có một kênh cập nhật tập trung.</p><p>Các cơ sở đào tạo luôn tìm kiếm kinh nghiệm thực tiễn từ những đơn vị đã đi trước để rút ngắn thời gian triển khai.</p><figure><img src=\"assets/images/blog/cover-05.svg\" alt=\"Minh họa cho bài viết Bản tin Hạ tầng Số & Bảo mật Dữ liệu\"><figcaption>Hình minh họa: Bản tin Hạ tầng Số & Bảo mật Dữ liệu</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Các chia sẻ được chọn lọc từ chính những cơ sở đào tạo đang vận hành hệ thống mỗi ngày.</p><ul><li>Cập nhật tính năng mới theo từng kỳ phát hành</li><li>Chia sẻ kinh nghiệm triển khai tại các đơn vị</li><li>Hướng dẫn thực hành ngắn gọn, dễ áp dụng</li><li>Thông báo lịch sự kiện và hội thảo sắp diễn ra</li></ul><blockquote>Học từ trải nghiệm của người đi trước luôn là cách nhanh nhất để tránh những con đường vòng.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m2",
+      "categoryId": "c6",
+      "tagIds": [
+        "t9",
+        "t10"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-11-16T14:54:00.000Z",
+      "createdAt": "2026-11-14T14:54:00.000Z",
+      "updatedAt": "2026-11-16T15:54:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 2012
+    },
+    {
+      "id": "p11",
+      "slug": "lam-the-nao-de-chuyen-doi-so-thanh-cong-ma-khong-gay-xao-tron-van-hanh",
+      "title": "Làm thế nào để chuyển đổi số thành công mà không gây xáo trộn vận hành?",
+      "excerpt": "Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư",
+      "contentHtml": "<p>Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư.</p><h2>Bối cảnh và thách thức</h2><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><figure><img src=\"assets/images/blog/cover-06.svg\" alt=\"Minh họa cho bài viết Làm thế nào để chuyển đổi số thành công mà không gây xáo trộn vận hành?\"><figcaption>Hình minh họa: Làm thế nào để chuyển đổi số thành công mà không gây xáo trộn vận hành?</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Một nền tảng tích hợp giúp thống nhất dữ liệu từ tuyển sinh, đào tạo, khảo thí đến chăm sóc người học trên cùng một hệ thống.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m3",
+      "categoryId": "c1",
+      "tagIds": [
+        "t1",
+        "t3"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-11-13T23:30:00.000Z",
+      "createdAt": "2026-11-11T23:30:00.000Z",
+      "updatedAt": "2026-11-14T00:30:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1854
+    },
+    {
+      "id": "p12",
+      "slug": "nang-tam-trai-nghiem-day-hoc-va-quan-ly",
+      "title": "Nâng tầm trải nghiệm dạy, học và quản lý",
+      "excerpt": "Kết nối tri thức, chuẩn hóa quản trị nhà trường và nâng tầm trải nghiệm dạy – học trong thời đại số",
+      "contentHtml": "<p>Kết nối tri thức, chuẩn hóa quản trị nhà trường và nâng tầm trải nghiệm dạy – học trong thời đại số.</p><h2>Bối cảnh và thách thức</h2><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><figure><img src=\"assets/images/blog/cover-07.svg\" alt=\"Minh họa cho bài viết Nâng tầm trải nghiệm dạy, học và quản lý\"><figcaption>Hình minh họa: Nâng tầm trải nghiệm dạy, học và quản lý</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Ứng dụng di động, ngân hàng câu hỏi số và trợ lý AI giúp cá nhân hóa lộ trình và rút ngắn thời gian chuẩn bị bài.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m4",
+      "categoryId": "c5",
+      "tagIds": [
+        "t12",
+        "t5"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-11-11T08:06:00.000Z",
+      "createdAt": "2026-11-09T08:06:00.000Z",
+      "updatedAt": "2026-11-11T09:06:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1218
+    },
+    {
+      "id": "p13",
+      "slug": "e-learning-va-lop-hoc-so-giai-phap-giu-vung-chat-luong",
+      "title": "E-Learning và lớp học số: Giải pháp giữ vững chất lượng",
+      "excerpt": "Cập nhật giải pháp công nghệ toàn diện từ quản lý đào tạo, khảo thí trực tuyến đến E-Learning tương tác",
+      "contentHtml": "<p>Cập nhật giải pháp công nghệ toàn diện từ quản lý đào tạo, khảo thí trực tuyến đến E-Learning tương tác.</p><h2>Bối cảnh và thách thức</h2><p>Học trực tuyến dễ rơi vào tình trạng học viên thiếu động lực, tương tác thấp và khó đánh giá mức độ tiếp thu thật sự.</p><p>Học liệu chưa được thiết kế cho môi trường số khiến nội dung nặng lý thuyết và khó duy trì sự tập trung.</p><figure><img src=\"assets/images/blog/cover-08.svg\" alt=\"Minh họa cho bài viết E-Learning và lớp học số: Giải pháp giữ vững chất lượng\"><figcaption>Hình minh họa: E-Learning và lớp học số: Giải pháp giữ vững chất lượng</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Kết hợp video ngắn, bài tập tương tác và bài kiểm tra thường xuyên giúp học viên chủ động theo dõi tiến độ của mình.</p><ul><li>Chia nhỏ bài giảng thành các đơn vị 5–10 phút</li><li>Đặt câu hỏi kiểm tra ngay sau mỗi phần</li><li>Theo dõi dữ liệu học tập để can thiệp sớm</li><li>Tạo không gian thảo luận cho cả lớp</li></ul><blockquote>Lớp học số hiệu quả không phải là lớp học truyền thống đưa lên mạng, mà là trải nghiệm được thiết kế lại.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m5",
+      "categoryId": "c4",
+      "tagIds": [
+        "t4",
+        "t5"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-11-08T20:42:00.000Z",
+      "createdAt": "2026-11-06T20:42:00.000Z",
+      "updatedAt": "2026-11-08T21:42:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1592
+    },
+    {
+      "id": "p14",
+      "slug": "khi-cong-nghe-ca-nhan-hoa-lo-trinh-tri-thuc",
+      "title": "Khi công nghệ cá nhân hóa lộ trình tri thức",
+      "excerpt": "Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư",
+      "contentHtml": "<p>Những mô hình quản trị tinh gọn giúp tổ chức bứt phá hiệu quả mà không dàn trải đầu tư.</p><h2>Bối cảnh và thách thức</h2><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><figure><img src=\"assets/images/blog/cover-01.svg\" alt=\"Minh họa cho bài viết Khi công nghệ cá nhân hóa lộ trình tri thức\"><figcaption>Hình minh họa: Khi công nghệ cá nhân hóa lộ trình tri thức</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Ứng dụng di động, ngân hàng câu hỏi số và trợ lý AI giúp cá nhân hóa lộ trình và rút ngắn thời gian chuẩn bị bài.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m6",
+      "categoryId": "c5",
+      "tagIds": [
+        "t8",
+        "t12"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-11-06T05:18:00.000Z",
+      "createdAt": "2026-11-04T05:18:00.000Z",
+      "updatedAt": "2026-11-06T06:18:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1713
+    },
+    {
+      "id": "p15",
+      "slug": "ngan-hang-cau-hoi-so-chuan-hoa-khao-thi-tu-nen-tang",
+      "title": "Ngân hàng câu hỏi số: Chuẩn hóa khảo thí từ nền tảng",
+      "excerpt": "Xây dựng kho câu hỏi dùng chung, tạo đề theo ma trận và chấm bài tự động giúp khảo thí minh bạch và chính xác",
+      "contentHtml": "<p>Xây dựng kho câu hỏi dùng chung, tạo đề theo ma trận và chấm bài tự động giúp khảo thí minh bạch và chính xác.</p><h2>Bối cảnh và thách thức</h2><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><figure><img src=\"assets/images/blog/cover-02.svg\" alt=\"Minh họa cho bài viết Ngân hàng câu hỏi số: Chuẩn hóa khảo thí từ nền tảng\"><figcaption>Hình minh họa: Ngân hàng câu hỏi số: Chuẩn hóa khảo thí từ nền tảng</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Chọn công nghệ xuất phát từ nhu cầu thực tế của người dạy và người học sẽ giúp tỷ lệ sử dụng cao và bền vững.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m7",
+      "categoryId": "c5",
+      "tagIds": [
+        "t6",
+        "t5"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-11-03T13:54:00.000Z",
+      "createdAt": "2026-11-01T13:54:00.000Z",
+      "updatedAt": "2026-11-03T14:54:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1435
+    },
+    {
+      "id": "p16",
+      "slug": "cham-bai-tu-dong-tiet-kiem-thoi-gian-cho-giang-vien",
+      "title": "Chấm bài tự động: Tiết kiệm thời gian cho giảng viên",
+      "excerpt": "Tự động hóa chấm điểm và phản hồi giúp giảng viên tập trung vào hoạt động giảng dạy có giá trị",
+      "contentHtml": "<p>Tự động hóa chấm điểm và phản hồi giúp giảng viên tập trung vào hoạt động giảng dạy có giá trị.</p><h2>Bối cảnh và thách thức</h2><p>Học liệu chưa được thiết kế cho môi trường số khiến nội dung nặng lý thuyết và khó duy trì sự tập trung.</p><p>Học trực tuyến dễ rơi vào tình trạng học viên thiếu động lực, tương tác thấp và khó đánh giá mức độ tiếp thu thật sự.</p><figure><img src=\"assets/images/blog/cover-03.svg\" alt=\"Minh họa cho bài viết Chấm bài tự động: Tiết kiệm thời gian cho giảng viên\"><figcaption>Hình minh họa: Chấm bài tự động: Tiết kiệm thời gian cho giảng viên</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Giảng viên cần công cụ chấm bài, phản hồi và theo dõi tiến độ tự động để dành thời gian cho tương tác chất lượng.</p><ul><li>Chia nhỏ bài giảng thành các đơn vị 5–10 phút</li><li>Đặt câu hỏi kiểm tra ngay sau mỗi phần</li><li>Theo dõi dữ liệu học tập để can thiệp sớm</li><li>Tạo không gian thảo luận cho cả lớp</li></ul><blockquote>Lớp học số hiệu quả không phải là lớp học truyền thống đưa lên mạng, mà là trải nghiệm được thiết kế lại.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m8",
+      "categoryId": "c4",
+      "tagIds": [
+        "t6",
+        "t3"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-10-31T22:30:00.000Z",
+      "createdAt": "2026-10-29T22:30:00.000Z",
+      "updatedAt": "2026-10-31T23:30:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1404
+    },
+    {
+      "id": "p17",
+      "slug": "xay-dung-khoa-hoc-truc-tuyen-hieu-qua-tu-hoc-lieu-mo",
+      "title": "Xây dựng khóa học trực tuyến hiệu quả từ học liệu mở",
+      "excerpt": "Hướng dẫn từng bước thiết kế khóa học, kết hợp học liệu mở và theo dõi tiến độ người học",
+      "contentHtml": "<p>Hướng dẫn từng bước thiết kế khóa học, kết hợp học liệu mở và theo dõi tiến độ người học.</p><h2>Bối cảnh và thách thức</h2><p>Học trực tuyến dễ rơi vào tình trạng học viên thiếu động lực, tương tác thấp và khó đánh giá mức độ tiếp thu thật sự.</p><p>Học liệu chưa được thiết kế cho môi trường số khiến nội dung nặng lý thuyết và khó duy trì sự tập trung.</p><figure><img src=\"assets/images/blog/cover-04.svg\" alt=\"Minh họa cho bài viết Xây dựng khóa học trực tuyến hiệu quả từ học liệu mở\"><figcaption>Hình minh họa: Xây dựng khóa học trực tuyến hiệu quả từ học liệu mở</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Kết hợp video ngắn, bài tập tương tác và bài kiểm tra thường xuyên giúp học viên chủ động theo dõi tiến độ của mình.</p><ul><li>Chia nhỏ bài giảng thành các đơn vị 5–10 phút</li><li>Đặt câu hỏi kiểm tra ngay sau mỗi phần</li><li>Theo dõi dữ liệu học tập để can thiệp sớm</li><li>Tạo không gian thảo luận cho cả lớp</li></ul><blockquote>Lớp học số hiệu quả không phải là lớp học truyền thống đưa lên mạng, mà là trải nghiệm được thiết kế lại.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m1",
+      "categoryId": "c4",
+      "tagIds": [
+        "t4",
+        "t5"
+      ],
+      "authorId": "u4",
+      "status": "published",
+      "publishedAt": "2026-10-29T11:06:00.000Z",
+      "createdAt": "2026-10-27T11:06:00.000Z",
+      "updatedAt": "2026-10-29T12:06:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 1062
+    },
+    {
+      "id": "p18",
+      "slug": "ai-ho-tro-tra-cuu-va-tong-hop-kien-thuc-trong-lop-hoc",
+      "title": "AI hỗ trợ tra cứu và tổng hợp kiến thức trong lớp học",
+      "excerpt": "Trợ lý AI giúp người học tra cứu nhanh, tổng hợp kiến thức và nhận gợi ý ôn tập phù hợp với năng lực",
+      "contentHtml": "<p>Trợ lý AI giúp người học tra cứu nhanh, tổng hợp kiến thức và nhận gợi ý ôn tập phù hợp với năng lực.</p><h2>Bối cảnh và thách thức</h2><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><figure><img src=\"assets/images/blog/cover-05.svg\" alt=\"Minh họa cho bài viết AI hỗ trợ tra cứu và tổng hợp kiến thức trong lớp học\"><figcaption>Hình minh họa: AI hỗ trợ tra cứu và tổng hợp kiến thức trong lớp học</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Ứng dụng di động, ngân hàng câu hỏi số và trợ lý AI giúp cá nhân hóa lộ trình và rút ngắn thời gian chuẩn bị bài.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m2",
+      "categoryId": "c5",
+      "tagIds": [
+        "t8",
+        "t12"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-10-26T19:42:00.000Z",
+      "createdAt": "2026-10-24T19:42:00.000Z",
+      "updatedAt": "2026-10-26T20:42:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 814
+    },
+    {
+      "id": "p19",
+      "slug": "cong-thong-tin-sinh-vien-mot-diem-cham-cho-moi-nhu-cau",
+      "title": "Cổng thông tin sinh viên: Một điểm chạm cho mọi nhu cầu",
+      "excerpt": "Tập trung đăng ký học phần, xem điểm, thanh toán và thông báo vào một cổng duy nhất, dễ dùng trên mọi thiết bị",
+      "contentHtml": "<p>Tập trung đăng ký học phần, xem điểm, thanh toán và thông báo vào một cổng duy nhất, dễ dùng trên mọi thiết bị.</p><h2>Bối cảnh và thách thức</h2><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><figure><img src=\"assets/images/blog/cover-06.svg\" alt=\"Minh họa cho bài viết Cổng thông tin sinh viên: Một điểm chạm cho mọi nhu cầu\"><figcaption>Hình minh họa: Cổng thông tin sinh viên: Một điểm chạm cho mọi nhu cầu</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Một nền tảng tích hợp giúp thống nhất dữ liệu từ tuyển sinh, đào tạo, khảo thí đến chăm sóc người học trên cùng một hệ thống.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m3",
+      "categoryId": "c1",
+      "tagIds": [
+        "t7",
+        "t12"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-10-24T04:18:00.000Z",
+      "createdAt": "2026-10-22T04:18:00.000Z",
+      "updatedAt": "2026-10-24T05:18:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 716
+    },
+    {
+      "id": "p20",
+      "slug": "ung-dung-di-dong-trong-quan-ly-dao-tao-hien-dai",
+      "title": "Ứng dụng di động trong quản lý đào tạo hiện đại",
+      "excerpt": "Từ lịch học, thông báo đến điểm danh và bài tập, ứng dụng di động đưa mọi thao tác về trong tầm tay",
+      "contentHtml": "<p>Từ lịch học, thông báo đến điểm danh và bài tập, ứng dụng di động đưa mọi thao tác về trong tầm tay.</p><h2>Bối cảnh và thách thức</h2><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><figure><img src=\"assets/images/blog/cover-07.svg\" alt=\"Minh họa cho bài viết Ứng dụng di động trong quản lý đào tạo hiện đại\"><figcaption>Hình minh họa: Ứng dụng di động trong quản lý đào tạo hiện đại</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Ứng dụng di động, ngân hàng câu hỏi số và trợ lý AI giúp cá nhân hóa lộ trình và rút ngắn thời gian chuẩn bị bài.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m4",
+      "categoryId": "c5",
+      "tagIds": [
+        "t11",
+        "t7"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-10-21T12:54:00.000Z",
+      "createdAt": "2026-10-19T12:54:00.000Z",
+      "updatedAt": "2026-10-21T13:54:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 878
+    },
+    {
+      "id": "p21",
+      "slug": "bao-cao-quan-tri-theo-thoi-gian-thuc-cho-nha-truong",
+      "title": "Báo cáo quản trị theo thời gian thực cho nhà trường",
+      "excerpt": "Dashboard tập trung giúp lãnh đạo nắm bắt tình hình tuyển sinh, đào tạo và tài chính chỉ trong một màn hình",
+      "contentHtml": "<p>Dashboard tập trung giúp lãnh đạo nắm bắt tình hình tuyển sinh, đào tạo và tài chính chỉ trong một màn hình.</p><h2>Bối cảnh và thách thức</h2><p>Khi dữ liệu nằm rải rác ở nhiều nơi, người quản lý thường ra quyết định dựa trên cảm tính hoặc báo cáo đã lỗi thời.</p><p>Thiếu bộ chỉ số thống nhất khiến các đơn vị đánh giá hiệu quả theo những thước đo khác nhau.</p><figure><img src=\"assets/images/blog/cover-08.svg\" alt=\"Minh họa cho bài viết Báo cáo quản trị theo thời gian thực cho nhà trường\"><figcaption>Hình minh họa: Báo cáo quản trị theo thời gian thực cho nhà trường</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Hệ thống báo cáo tập trung cung cấp bức tranh theo thời gian thực để lãnh đạo nắm bắt tình hình và hành động kịp thời.</p><ul><li>Xác định số ít chỉ số then chốt thay vì theo dõi mọi thứ</li><li>Cập nhật dữ liệu tự động để tránh báo cáo thủ công</li><li>Phân quyền xem dữ liệu theo vai trò</li><li>Gắn mỗi chỉ số với một người chịu trách nhiệm</li></ul><blockquote>Không đo lường được thì khó cải thiện, nhưng đo quá nhiều thì không còn biết cải thiện gì.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m5",
+      "categoryId": "c3",
+      "tagIds": [
+        "t2",
+        "t7"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-10-19T01:30:00.000Z",
+      "createdAt": "2026-10-17T01:30:00.000Z",
+      "updatedAt": "2026-10-19T02:30:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 884
+    },
+    {
+      "id": "p22",
+      "slug": "tu-dong-hoa-quy-trinh-hanh-chinh-trong-truong-hoc",
+      "title": "Tự động hóa quy trình hành chính trong trường học",
+      "excerpt": "Số hóa luồng phê duyệt, văn thư và biểu mẫu giúp rút ngắn thời gian xử lý và minh bạch trách nhiệm",
+      "contentHtml": "<p>Số hóa luồng phê duyệt, văn thư và biểu mẫu giúp rút ngắn thời gian xử lý và minh bạch trách nhiệm.</p><h2>Bối cảnh và thách thức</h2><p>Quy trình thiếu chuẩn hóa dẫn đến sai sót, chậm trễ phê duyệt và khó truy vết trách nhiệm khi có sự cố.</p><p>Các thao tác thủ công lặp đi lặp lại như nhập liệu, xếp lịch hay tổng hợp báo cáo tiêu tốn rất nhiều thời gian của đội ngũ vận hành.</p><figure><img src=\"assets/images/blog/cover-01.svg\" alt=\"Minh họa cho bài viết Tự động hóa quy trình hành chính trong trường học\"><figcaption>Hình minh họa: Tự động hóa quy trình hành chính trong trường học</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Luồng phê duyệt điện tử với thông báo tự động đảm bảo mọi yêu cầu được xử lý đúng hạn và có lịch sử minh bạch.</p><ul><li>Lập bản đồ quy trình hiện tại trước khi tự động hóa</li><li>Tự động hóa từng bước nhỏ rồi mới mở rộng</li><li>Thiết lập cảnh báo khi quy trình bị chậm</li><li>Đo thời gian xử lý trước và sau để chứng minh hiệu quả</li></ul><blockquote>Tự động hóa tốt nhất là loại bỏ việc không cần làm, rồi mới đến việc làm nhanh hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m6",
+      "categoryId": "c2",
+      "tagIds": [
+        "t3",
+        "t1"
+      ],
+      "authorId": "u3",
+      "status": "published",
+      "publishedAt": "2026-10-16T10:06:00.000Z",
+      "createdAt": "2026-10-14T10:06:00.000Z",
+      "updatedAt": "2026-10-16T11:06:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 901
+    },
+    {
+      "id": "p23",
+      "slug": "bao-mat-du-lieu-nguoi-hoc-nhung-nguyen-tac-cot-loi",
+      "title": "Bảo mật dữ liệu người học: Những nguyên tắc cốt lõi",
+      "excerpt": "Phân quyền truy cập, mã hóa và sao lưu định kỳ là nền tảng để bảo vệ thông tin cá nhân của người học",
+      "contentHtml": "<p>Phân quyền truy cập, mã hóa và sao lưu định kỳ là nền tảng để bảo vệ thông tin cá nhân của người học.</p><h2>Bối cảnh và thách thức</h2><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><figure><img src=\"assets/images/blog/cover-02.svg\" alt=\"Minh họa cho bài viết Bảo mật dữ liệu người học: Những nguyên tắc cốt lõi\"><figcaption>Hình minh họa: Bảo mật dữ liệu người học: Những nguyên tắc cốt lõi</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Một nền tảng tích hợp giúp thống nhất dữ liệu từ tuyển sinh, đào tạo, khảo thí đến chăm sóc người học trên cùng một hệ thống.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m7",
+      "categoryId": "c1",
+      "tagIds": [
+        "t9",
+        "t10"
+      ],
+      "authorId": "u1",
+      "status": "published",
+      "publishedAt": "2026-10-13T18:42:00.000Z",
+      "createdAt": "2026-10-11T18:42:00.000Z",
+      "updatedAt": "2026-10-13T19:42:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 581
+    },
+    {
+      "id": "p24",
+      "slug": "lo-trinh-so-hoa-truong-hoc-trong-12-thang",
+      "title": "Lộ trình số hóa trường học trong 12 tháng",
+      "excerpt": "Khung lộ trình theo quý giúp nhà trường triển khai chuyển đổi số có trọng tâm, đo lường được hiệu quả",
+      "contentHtml": "<p>Khung lộ trình theo quý giúp nhà trường triển khai chuyển đổi số có trọng tâm, đo lường được hiệu quả.</p><h2>Bối cảnh và thách thức</h2><p>Điểm nghẽn lớn nhất của chuyển đổi số thường không nằm ở công nghệ mà ở thói quen làm việc, dữ liệu chưa chuẩn hóa và thiếu một lộ trình rõ ràng.</p><p>Nhiều tổ chức giáo dục vẫn vận hành bằng hồ sơ giấy, bảng tính rời rạc và phần mềm không kết nối, khiến thông tin bị phân mảnh và khó kiểm soát.</p><figure><img src=\"assets/images/blog/cover-03.svg\" alt=\"Minh họa cho bài viết Lộ trình số hóa trường học trong 12 tháng\"><figcaption>Hình minh họa: Lộ trình số hóa trường học trong 12 tháng</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Triển khai theo từng giai đoạn nhỏ cho phép đo hiệu quả sớm, điều chỉnh kịp thời và giảm rủi ro cho vận hành hằng ngày.</p><ul><li>Chuẩn hóa dữ liệu dùng chung giữa các phòng ban</li><li>Ưu tiên quy trình có tác động lớn và dễ triển khai trước</li><li>Đào tạo người dùng song song với triển khai kỹ thuật</li><li>Theo dõi chỉ số hiệu quả ngay từ tuần đầu tiên</li></ul><blockquote>Chuyển đổi số thành công khi con người, quy trình và công nghệ cùng thay đổi một nhịp.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m8",
+      "categoryId": "c1",
+      "tagIds": [
+        "t1",
+        "t7"
+      ],
+      "authorId": "u2",
+      "status": "published",
+      "publishedAt": "2026-10-11T03:18:00.000Z",
+      "createdAt": "2026-10-09T03:18:00.000Z",
+      "updatedAt": "2026-10-11T04:18:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 629
+    },
+    {
+      "id": "p25",
+      "slug": "xu-huong-edtech-2027",
+      "title": "Xu hướng EdTech 2027 (bản nháp)",
+      "excerpt": "Tổng hợp những xu hướng công nghệ giáo dục đáng chú ý trong năm tới",
+      "contentHtml": "<p>Tổng hợp những xu hướng công nghệ giáo dục đáng chú ý trong năm tới.</p><h2>Bối cảnh và thách thức</h2><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><figure><img src=\"assets/images/blog/cover-04.svg\" alt=\"Minh họa cho bài viết Xu hướng EdTech 2027 (bản nháp)\"><figcaption>Hình minh họa: Xu hướng EdTech 2027 (bản nháp)</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Chọn công nghệ xuất phát từ nhu cầu thực tế của người dạy và người học sẽ giúp tỷ lệ sử dụng cao và bền vững.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": null,
+      "categoryId": "c5",
+      "tagIds": [
+        "t8"
+      ],
+      "authorId": "u3",
+      "status": "draft",
+      "publishedAt": null,
+      "createdAt": "2026-12-05T10:00:00+07:00",
+      "updatedAt": "2026-12-05T10:00:00+07:00",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    },
+    {
+      "id": "p26",
+      "slug": "huong-dan-tich-hop-lms-voi-he-thong-dao-tao",
+      "title": "Hướng dẫn tích hợp LMS với hệ thống đào tạo (bản nháp)",
+      "excerpt": "Các bước kết nối LMS với hệ thống quản lý đào tạo để đồng bộ lớp học và điểm số",
+      "contentHtml": "<p>Các bước kết nối LMS với hệ thống quản lý đào tạo để đồng bộ lớp học và điểm số.</p><h2>Bối cảnh và thách thức</h2><p>Học liệu chưa được thiết kế cho môi trường số khiến nội dung nặng lý thuyết và khó duy trì sự tập trung.</p><p>Học trực tuyến dễ rơi vào tình trạng học viên thiếu động lực, tương tác thấp và khó đánh giá mức độ tiếp thu thật sự.</p><figure><img src=\"assets/images/blog/cover-05.svg\" alt=\"Minh họa cho bài viết Hướng dẫn tích hợp LMS với hệ thống đào tạo (bản nháp)\"><figcaption>Hình minh họa: Hướng dẫn tích hợp LMS với hệ thống đào tạo (bản nháp)</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Giảng viên cần công cụ chấm bài, phản hồi và theo dõi tiến độ tự động để dành thời gian cho tương tác chất lượng.</p><ul><li>Chia nhỏ bài giảng thành các đơn vị 5–10 phút</li><li>Đặt câu hỏi kiểm tra ngay sau mỗi phần</li><li>Theo dõi dữ liệu học tập để can thiệp sớm</li><li>Tạo không gian thảo luận cho cả lớp</li></ul><blockquote>Lớp học số hiệu quả không phải là lớp học truyền thống đưa lên mạng, mà là trải nghiệm được thiết kế lại.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": null,
+      "categoryId": "c4",
+      "tagIds": [
+        "t5",
+        "t7"
+      ],
+      "authorId": "u4",
+      "status": "draft",
+      "publishedAt": null,
+      "createdAt": "2026-12-05T10:00:00+07:00",
+      "updatedAt": "2026-12-05T10:00:00+07:00",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    },
+    {
+      "id": "p27",
+      "slug": "kinh-nghiem-trien-khai-tai-truong-dai-hoc",
+      "title": "Kinh nghiệm triển khai tại trường đại học (bản nháp)",
+      "excerpt": "Những bài học rút ra từ quá trình triển khai nền tảng số tại một trường đại học quy mô lớn",
+      "contentHtml": "<p>Những bài học rút ra từ quá trình triển khai nền tảng số tại một trường đại học quy mô lớn.</p><h2>Bối cảnh và thách thức</h2><p>Các cơ sở đào tạo luôn tìm kiếm kinh nghiệm thực tiễn từ những đơn vị đã đi trước để rút ngắn thời gian triển khai.</p><p>Thông tin về sản phẩm và tính năng mới thường khó theo dõi nếu không có một kênh cập nhật tập trung.</p><figure><img src=\"assets/images/blog/cover-06.svg\" alt=\"Minh họa cho bài viết Kinh nghiệm triển khai tại trường đại học (bản nháp)\"><figcaption>Hình minh họa: Kinh nghiệm triển khai tại trường đại học (bản nháp)</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Bản tin tổng hợp các câu chuyện thành công, hướng dẫn triển khai và cập nhật sản phẩm mới nhất từ Edusoft.</p><ul><li>Cập nhật tính năng mới theo từng kỳ phát hành</li><li>Chia sẻ kinh nghiệm triển khai tại các đơn vị</li><li>Hướng dẫn thực hành ngắn gọn, dễ áp dụng</li><li>Thông báo lịch sự kiện và hội thảo sắp diễn ra</li></ul><blockquote>Học từ trải nghiệm của người đi trước luôn là cách nhanh nhất để tránh những con đường vòng.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": null,
+      "categoryId": "c6",
+      "tagIds": [
+        "t1"
+      ],
+      "authorId": "u4",
+      "status": "draft",
+      "publishedAt": null,
+      "createdAt": "2026-12-05T10:00:00+07:00",
+      "updatedAt": "2026-12-05T10:00:00+07:00",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    },
+    {
+      "id": "p28",
+      "slug": "sap-ra-mat-edusoft-lms-plus-phien-ban-moi",
+      "title": "Sắp ra mắt: Edusoft LMS Plus phiên bản mới",
+      "excerpt": "Giới thiệu những cải tiến trải nghiệm học tập và công cụ giảng dạy trong phiên bản LMS Plus sắp phát hành",
+      "contentHtml": "<p>Giới thiệu những cải tiến trải nghiệm học tập và công cụ giảng dạy trong phiên bản LMS Plus sắp phát hành.</p><h2>Bối cảnh và thách thức</h2><p>Thông tin về sản phẩm và tính năng mới thường khó theo dõi nếu không có một kênh cập nhật tập trung.</p><p>Các cơ sở đào tạo luôn tìm kiếm kinh nghiệm thực tiễn từ những đơn vị đã đi trước để rút ngắn thời gian triển khai.</p><figure><img src=\"assets/images/blog/cover-07.svg\" alt=\"Minh họa cho bài viết Sắp ra mắt: Edusoft LMS Plus phiên bản mới\"><figcaption>Hình minh họa: Sắp ra mắt: Edusoft LMS Plus phiên bản mới</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Các chia sẻ được chọn lọc từ chính những cơ sở đào tạo đang vận hành hệ thống mỗi ngày.</p><ul><li>Cập nhật tính năng mới theo từng kỳ phát hành</li><li>Chia sẻ kinh nghiệm triển khai tại các đơn vị</li><li>Hướng dẫn thực hành ngắn gọn, dễ áp dụng</li><li>Thông báo lịch sự kiện và hội thảo sắp diễn ra</li></ul><blockquote>Học từ trải nghiệm của người đi trước luôn là cách nhanh nhất để tránh những con đường vòng.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m4",
+      "categoryId": "c6",
+      "tagIds": [
+        "t5",
+        "t4"
+      ],
+      "authorId": "u2",
+      "status": "scheduled",
+      "publishedAt": "2026-12-24T09:00:00+07:00",
+      "createdAt": "2026-12-22T02:00:00.000Z",
+      "updatedAt": "2026-12-22T02:00:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    },
+    {
+      "id": "p29",
+      "slug": "to-chuc-thi-truc-tuyen-quy-mo-lon-nhung-dieu-can-chuan-bi",
+      "title": "Tổ chức thi trực tuyến quy mô lớn: Những điều cần chuẩn bị",
+      "excerpt": "Danh sách kiểm tra hạ tầng, ngân hàng đề và quy chế để kỳ thi trực tuyến diễn ra suôn sẻ",
+      "contentHtml": "<p>Danh sách kiểm tra hạ tầng, ngân hàng đề và quy chế để kỳ thi trực tuyến diễn ra suôn sẻ.</p><h2>Bối cảnh và thách thức</h2><p>Công nghệ phát triển nhanh nhưng không phải giải pháp nào cũng phù hợp với bối cảnh, ngân sách và năng lực của nhà trường.</p><p>Giảng viên và người học cần công cụ dễ dùng, nếu không sẽ nhanh chóng quay lại cách làm cũ.</p><figure><img src=\"assets/images/blog/cover-08.svg\" alt=\"Minh họa cho bài viết Tổ chức thi trực tuyến quy mô lớn: Những điều cần chuẩn bị\"><figcaption>Hình minh họa: Tổ chức thi trực tuyến quy mô lớn: Những điều cần chuẩn bị</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Chọn công nghệ xuất phát từ nhu cầu thực tế của người dạy và người học sẽ giúp tỷ lệ sử dụng cao và bền vững.</p><ul><li>Khảo sát nhu cầu người dùng trước khi chọn công nghệ</li><li>Ưu tiên trải nghiệm đơn giản, ít bước thao tác</li><li>Triển khai thí điểm tại một nhóm nhỏ</li><li>Thu thập phản hồi để cải tiến liên tục</li></ul><blockquote>Công nghệ chỉ thật sự có giá trị khi người dùng cảm thấy công việc của họ trở nên dễ dàng hơn.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m5",
+      "categoryId": "c5",
+      "tagIds": [
+        "t6",
+        "t10"
+      ],
+      "authorId": "u1",
+      "status": "scheduled",
+      "publishedAt": "2027-01-08T09:00:00+07:00",
+      "createdAt": "2027-01-06T02:00:00.000Z",
+      "updatedAt": "2027-01-06T02:00:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    },
+    {
+      "id": "p30",
+      "slug": "tong-ket-hoat-dong-edusoft-nam-2025",
+      "title": "Tổng kết hoạt động Edusoft năm 2025",
+      "excerpt": "Nhìn lại những cột mốc sản phẩm và các đối tác đồng hành của Edusoft trong năm 2025",
+      "contentHtml": "<p>Nhìn lại những cột mốc sản phẩm và các đối tác đồng hành của Edusoft trong năm 2025.</p><h2>Bối cảnh và thách thức</h2><p>Thông tin về sản phẩm và tính năng mới thường khó theo dõi nếu không có một kênh cập nhật tập trung.</p><p>Các cơ sở đào tạo luôn tìm kiếm kinh nghiệm thực tiễn từ những đơn vị đã đi trước để rút ngắn thời gian triển khai.</p><figure><img src=\"assets/images/blog/cover-01.svg\" alt=\"Minh họa cho bài viết Tổng kết hoạt động Edusoft năm 2025\"><figcaption>Hình minh họa: Tổng kết hoạt động Edusoft năm 2025</figcaption></figure><h2>Giải pháp và cách tiếp cận</h2><p>Các chia sẻ được chọn lọc từ chính những cơ sở đào tạo đang vận hành hệ thống mỗi ngày.</p><ul><li>Cập nhật tính năng mới theo từng kỳ phát hành</li><li>Chia sẻ kinh nghiệm triển khai tại các đơn vị</li><li>Hướng dẫn thực hành ngắn gọn, dễ áp dụng</li><li>Thông báo lịch sự kiện và hội thảo sắp diễn ra</li></ul><blockquote>Học từ trải nghiệm của người đi trước luôn là cách nhanh nhất để tránh những con đường vòng.</blockquote><h2>Lộ trình triển khai</h2><ol><li>Đánh giá hiện trạng và xác định mục tiêu ưu tiên.</li><li>Chuẩn hóa dữ liệu và quy trình cốt lõi.</li><li>Triển khai thí điểm tại một nhóm nhỏ.</li><li>Nhân rộng và đo lường hiệu quả định kỳ.</li></ol><p>Để tìm hiểu thêm về giải pháp phù hợp với đơn vị của bạn, hãy <a href=\"demo.html\">đăng ký demo cùng Edusoft</a> và trao đổi trực tiếp với chuyên gia.</p>",
+      "coverMediaId": "m6",
+      "categoryId": "c6",
+      "tagIds": [
+        "t1"
+      ],
+      "authorId": "u1",
+      "status": "archived",
+      "publishedAt": "2025-12-30T09:00:00+07:00",
+      "createdAt": "2025-12-28T02:00:00.000Z",
+      "updatedAt": "2025-12-28T02:00:00.000Z",
+      "readingMinutes": 2,
+      "isFeatured": false,
+      "seoTitle": "",
+      "seoDescription": "",
+      "views": 0
+    }
+  ],
+  "comments": [
+    {
+      "id": "cm1",
+      "postId": "p1",
+      "parentId": null,
+      "authorName": "Nguyễn Văn An",
+      "authorEmail": "nguyen.van.an@example.com",
+      "content": "Bài viết rất hữu ích, cảm ơn tác giả đã chia sẻ.",
+      "status": "approved",
+      "createdAt": "2026-12-10T06:30:00.000Z"
+    },
+    {
+      "id": "cm2",
+      "postId": "p2",
+      "parentId": null,
+      "authorName": "Trần Thị Bình",
+      "authorEmail": "tran.thi.binh@example.com",
+      "content": "Trường chúng tôi cũng đang triển khai theo hướng này, rất đáng tham khảo.",
+      "status": "approved",
+      "createdAt": "2026-12-07T20:06:00.000Z"
+    },
+    {
+      "id": "cm3",
+      "postId": "p3",
+      "parentId": null,
+      "authorName": "Lê Hoàng Cường",
+      "authorEmail": "le.hoang.cuong@example.com",
+      "content": "Cho mình hỏi có tài liệu chi tiết hơn về phần lộ trình không ạ?",
+      "status": "approved",
+      "createdAt": "2026-12-05T09:42:00.000Z"
+    },
+    {
+      "id": "cm4",
+      "postId": "p4",
+      "parentId": null,
+      "authorName": "Phạm Thu Dung",
+      "authorEmail": "pham.thu.dung@example.com",
+      "content": "Nội dung dễ hiểu và có tính ứng dụng cao.",
+      "status": "approved",
+      "createdAt": "2026-12-02T23:18:00.000Z"
+    },
+    {
+      "id": "cm5",
+      "postId": "p5",
+      "parentId": null,
+      "authorName": "Hoàng Minh Đức",
+      "authorEmail": "hoang.minh.duc@example.com",
+      "content": "Mong Edusoft có thêm nhiều bài về chủ đề này.",
+      "status": "approved",
+      "createdAt": "2026-11-30T16:54:00.000Z"
+    },
+    {
+      "id": "cm6",
+      "postId": "p6",
+      "parentId": null,
+      "authorName": "Vũ Lan Hương",
+      "authorEmail": "vu.lan.huong@example.com",
+      "content": "Phần bảng so sánh rất rõ ràng, mình đã lưu lại để dùng cho báo cáo.",
+      "status": "approved",
+      "createdAt": "2026-11-28T06:30:00.000Z"
+    },
+    {
+      "id": "cm7",
+      "postId": "p7",
+      "parentId": null,
+      "authorName": "Đặng Quốc Khánh",
+      "authorEmail": "dang.quoc.khanh@example.com",
+      "content": "Đơn vị mình gặp đúng thách thức được nêu ở phần bối cảnh.",
+      "status": "approved",
+      "createdAt": "2026-11-25T20:06:00.000Z"
+    },
+    {
+      "id": "cm8",
+      "postId": "p8",
+      "parentId": null,
+      "authorName": "Bùi Thanh Mai",
+      "authorEmail": "bui.thanh.mai@example.com",
+      "content": "Cảm ơn bài viết, mình sẽ chia sẻ cho đồng nghiệp.",
+      "status": "approved",
+      "createdAt": "2026-11-23T09:42:00.000Z"
+    },
+    {
+      "id": "cm9",
+      "postId": "p9",
+      "parentId": null,
+      "authorName": "Ngô Tuấn Nam",
+      "authorEmail": "ngo.tuan.nam@example.com",
+      "content": "Có thể cho mình xin thông tin liên hệ để được tư vấn demo không?",
+      "status": "approved",
+      "createdAt": "2026-11-21T03:18:00.000Z"
+    },
+    {
+      "id": "cm10",
+      "postId": "p10",
+      "parentId": null,
+      "authorName": "Đỗ Phương Oanh",
+      "authorEmail": "do.phuong.oanh@example.com",
+      "content": "Bài viết rất hữu ích, cảm ơn tác giả đã chia sẻ.",
+      "status": "approved",
+      "createdAt": "2026-11-18T16:54:00.000Z"
+    },
+    {
+      "id": "cm11",
+      "postId": "p1",
+      "parentId": null,
+      "authorName": "Nguyễn Văn An",
+      "authorEmail": "nguyen.van.an@example.com",
+      "content": "Trường chúng tôi cũng đang triển khai theo hướng này, rất đáng tham khảo.",
+      "status": "approved",
+      "createdAt": "2026-12-12T08:30:00.000Z"
+    },
+    {
+      "id": "cm12",
+      "postId": "p2",
+      "parentId": null,
+      "authorName": "Trần Thị Bình",
+      "authorEmail": "tran.thi.binh@example.com",
+      "content": "Cho mình hỏi có tài liệu chi tiết hơn về phần lộ trình không ạ?",
+      "status": "approved",
+      "createdAt": "2026-12-09T22:06:00.000Z"
+    },
+    {
+      "id": "cm13",
+      "postId": "p3",
+      "parentId": null,
+      "authorName": "Lê Hoàng Cường",
+      "authorEmail": "le.hoang.cuong@example.com",
+      "content": "Nội dung dễ hiểu và có tính ứng dụng cao.",
+      "status": "approved",
+      "createdAt": "2026-12-07T11:42:00.000Z"
+    },
+    {
+      "id": "cm14",
+      "postId": "p4",
+      "parentId": null,
+      "authorName": "Phạm Thu Dung",
+      "authorEmail": "pham.thu.dung@example.com",
+      "content": "Mong Edusoft có thêm nhiều bài về chủ đề này.",
+      "status": "approved",
+      "createdAt": "2026-12-05T01:18:00.000Z"
+    },
+    {
+      "id": "cm15",
+      "postId": "p5",
+      "parentId": null,
+      "authorName": "Hoàng Minh Đức",
+      "authorEmail": "hoang.minh.duc@example.com",
+      "content": "Phần bảng so sánh rất rõ ràng, mình đã lưu lại để dùng cho báo cáo.",
+      "status": "approved",
+      "createdAt": "2026-12-02T18:54:00.000Z"
+    },
+    {
+      "id": "cm16",
+      "postId": "p6",
+      "parentId": null,
+      "authorName": "Vũ Lan Hương",
+      "authorEmail": "vu.lan.huong@example.com",
+      "content": "Đơn vị mình gặp đúng thách thức được nêu ở phần bối cảnh.",
+      "status": "approved",
+      "createdAt": "2026-11-30T08:30:00.000Z"
+    },
+    {
+      "id": "cm17",
+      "postId": "p7",
+      "parentId": null,
+      "authorName": "Đặng Quốc Khánh",
+      "authorEmail": "dang.quoc.khanh@example.com",
+      "content": "Cảm ơn bài viết, mình sẽ chia sẻ cho đồng nghiệp.",
+      "status": "approved",
+      "createdAt": "2026-11-27T22:06:00.000Z"
+    },
+    {
+      "id": "cm18",
+      "postId": "p8",
+      "parentId": null,
+      "authorName": "Bùi Thanh Mai",
+      "authorEmail": "bui.thanh.mai@example.com",
+      "content": "Có thể cho mình xin thông tin liên hệ để được tư vấn demo không?",
+      "status": "approved",
+      "createdAt": "2026-11-25T11:42:00.000Z"
+    },
+    {
+      "id": "cm19",
+      "postId": "p9",
+      "parentId": null,
+      "authorName": "Ngô Tuấn Nam",
+      "authorEmail": "ngo.tuan.nam@example.com",
+      "content": "Bài viết rất hữu ích, cảm ơn tác giả đã chia sẻ.",
+      "status": "pending",
+      "createdAt": "2026-11-23T05:18:00.000Z"
+    },
+    {
+      "id": "cm20",
+      "postId": "p10",
+      "parentId": null,
+      "authorName": "Đỗ Phương Oanh",
+      "authorEmail": "do.phuong.oanh@example.com",
+      "content": "Trường chúng tôi cũng đang triển khai theo hướng này, rất đáng tham khảo.",
+      "status": "pending",
+      "createdAt": "2026-11-20T18:54:00.000Z"
+    },
+    {
+      "id": "cm21",
+      "postId": "p1",
+      "parentId": null,
+      "authorName": "Nguyễn Văn An",
+      "authorEmail": "nguyen.van.an@example.com",
+      "content": "Cho mình hỏi có tài liệu chi tiết hơn về phần lộ trình không ạ?",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:30:00.000Z"
+    },
+    {
+      "id": "cm22",
+      "postId": "p2",
+      "parentId": null,
+      "authorName": "Trần Thị Bình",
+      "authorEmail": "tran.thi.binh@example.com",
+      "content": "Nội dung dễ hiểu và có tính ứng dụng cao.",
+      "status": "pending",
+      "createdAt": "2026-12-12T00:06:00.000Z"
+    },
+    {
+      "id": "cm23",
+      "postId": "p3",
+      "parentId": null,
+      "authorName": "Lê Hoàng Cường",
+      "authorEmail": "le.hoang.cuong@example.com",
+      "content": "Mong Edusoft có thêm nhiều bài về chủ đề này.",
+      "status": "pending",
+      "createdAt": "2026-12-09T13:42:00.000Z"
+    },
+    {
+      "id": "cm24",
+      "postId": "p4",
+      "parentId": null,
+      "authorName": "Phạm Thu Dung",
+      "authorEmail": "pham.thu.dung@example.com",
+      "content": "Phần bảng so sánh rất rõ ràng, mình đã lưu lại để dùng cho báo cáo.",
+      "status": "pending",
+      "createdAt": "2026-12-07T03:18:00.000Z"
+    },
+    {
+      "id": "cm25",
+      "postId": "p5",
+      "parentId": null,
+      "authorName": "Hoàng Minh Đức",
+      "authorEmail": "hoang.minh.duc@example.com",
+      "content": "Mua ngay sản phẩm giá rẻ tại website abc-spam.example, bấm vào đây!",
+      "status": "spam",
+      "createdAt": "2026-12-04T20:54:00.000Z"
+    },
+    {
+      "id": "cm26",
+      "postId": "p6",
+      "parentId": null,
+      "authorName": "Vũ Lan Hương",
+      "authorEmail": "vu.lan.huong@example.com",
+      "content": "Mua ngay sản phẩm giá rẻ tại website abc-spam.example, bấm vào đây!",
+      "status": "spam",
+      "createdAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "cm27",
+      "postId": "p7",
+      "parentId": null,
+      "authorName": "Đặng Quốc Khánh",
+      "authorEmail": "dang.quoc.khanh@example.com",
+      "content": "Có thể cho mình xin thông tin liên hệ để được tư vấn demo không?",
+      "status": "trash",
+      "createdAt": "2026-11-30T00:06:00.000Z"
+    },
+    {
+      "id": "cm28",
+      "postId": "p8",
+      "parentId": null,
+      "authorName": "Bùi Thanh Mai",
+      "authorEmail": "bui.thanh.mai@example.com",
+      "content": "Bài viết rất hữu ích, cảm ơn tác giả đã chia sẻ.",
+      "status": "trash",
+      "createdAt": "2026-11-27T13:42:00.000Z"
+    },
+    {
+      "id": "cm29",
+      "postId": "p1",
+      "parentId": "cm1",
+      "authorName": "Nguyễn Minh Hoàng",
+      "authorEmail": "admin@edusoft.vn",
+      "content": "Cảm ơn bạn đã quan tâm! Edusoft sẽ tiếp tục chia sẻ thêm nhiều nội dung hữu ích.",
+      "status": "approved",
+      "isStaff": true,
+      "createdAt": "2026-12-10T08:30:00.000Z"
+    },
+    {
+      "id": "cm30",
+      "postId": "p6",
+      "parentId": "cm6",
+      "authorName": "Trần Thu Hà",
+      "authorEmail": "editor@edusoft.vn",
+      "content": "Cảm ơn bạn đã quan tâm! Edusoft sẽ tiếp tục chia sẻ thêm nhiều nội dung hữu ích.",
+      "status": "approved",
+      "isStaff": true,
+      "createdAt": "2026-11-28T08:30:00.000Z"
+    }
+  ],
+  "settings": {
+    "siteName": "Edusoft Blog",
+    "siteDescription": "Khám phá những câu chuyện mới, lời khuyên từ chuyên gia và các diễn biến mới nhất trong lĩnh vực chuyển đổi số.",
+    "logo": "",
+    "favicon": "",
+    "postsPerPage": 9,
+    "featuredCount": 5,
+    "stats": {
+      "postsLabel": "300+",
+      "readersLabel": "100k+"
+    },
+    "allowComments": true,
+    "moderateComments": true,
+    "commentBlockedWords": [
+      "abc-spam"
+    ],
+    "seoTitle": "Edusoft Blog - Chuyển đổi số & Quản trị giáo dục",
+    "seoDescription": "Blog của Edusoft: kiến thức, xu hướng và kinh nghiệm chuyển đổi số, E-Learning, quản trị đào tạo."
+  },
+  "viewsDaily": [
+    {
+      "date": "2026-09-14",
+      "total": 284
+    },
+    {
+      "date": "2026-09-15",
+      "total": 271
+    },
+    {
+      "date": "2026-09-16",
+      "total": 255
+    },
+    {
+      "date": "2026-09-17",
+      "total": 315
+    },
+    {
+      "date": "2026-09-18",
+      "total": 238
+    },
+    {
+      "date": "2026-09-19",
+      "total": 174
+    },
+    {
+      "date": "2026-09-20",
+      "total": 233
+    },
+    {
+      "date": "2026-09-21",
+      "total": 254
+    },
+    {
+      "date": "2026-09-22",
+      "total": 351
+    },
+    {
+      "date": "2026-09-23",
+      "total": 299
+    },
+    {
+      "date": "2026-09-24",
+      "total": 266
+    },
+    {
+      "date": "2026-09-25",
+      "total": 364
+    },
+    {
+      "date": "2026-09-26",
+      "total": 217
+    },
+    {
+      "date": "2026-09-27",
+      "total": 261
+    },
+    {
+      "date": "2026-09-28",
+      "total": 298
+    },
+    {
+      "date": "2026-09-29",
+      "total": 344
+    },
+    {
+      "date": "2026-09-30",
+      "total": 390
+    },
+    {
+      "date": "2026-10-01",
+      "total": 353
+    },
+    {
+      "date": "2026-10-02",
+      "total": 388
+    },
+    {
+      "date": "2026-10-03",
+      "total": 300
+    },
+    {
+      "date": "2026-10-04",
+      "total": 276
+    },
+    {
+      "date": "2026-10-05",
+      "total": 436
+    },
+    {
+      "date": "2026-10-06",
+      "total": 388
+    },
+    {
+      "date": "2026-10-07",
+      "total": 413
+    },
+    {
+      "date": "2026-10-08",
+      "total": 349
+    },
+    {
+      "date": "2026-10-09",
+      "total": 442
+    },
+    {
+      "date": "2026-10-10",
+      "total": 293
+    },
+    {
+      "date": "2026-10-11",
+      "total": 246
+    },
+    {
+      "date": "2026-10-12",
+      "total": 382
+    },
+    {
+      "date": "2026-10-13",
+      "total": 358
+    },
+    {
+      "date": "2026-10-14",
+      "total": 454
+    },
+    {
+      "date": "2026-10-15",
+      "total": 365
+    },
+    {
+      "date": "2026-10-16",
+      "total": 410
+    },
+    {
+      "date": "2026-10-17",
+      "total": 309
+    },
+    {
+      "date": "2026-10-18",
+      "total": 308
+    },
+    {
+      "date": "2026-10-19",
+      "total": 434
+    },
+    {
+      "date": "2026-10-20",
+      "total": 419
+    },
+    {
+      "date": "2026-10-21",
+      "total": 498
+    },
+    {
+      "date": "2026-10-22",
+      "total": 441
+    },
+    {
+      "date": "2026-10-23",
+      "total": 413
+    },
+    {
+      "date": "2026-10-24",
+      "total": 283
+    },
+    {
+      "date": "2026-10-25",
+      "total": 331
+    },
+    {
+      "date": "2026-10-26",
+      "total": 403
+    },
+    {
+      "date": "2026-10-27",
+      "total": 438
+    },
+    {
+      "date": "2026-10-28",
+      "total": 422
+    },
+    {
+      "date": "2026-10-29",
+      "total": 453
+    },
+    {
+      "date": "2026-10-30",
+      "total": 410
+    },
+    {
+      "date": "2026-10-31",
+      "total": 300
+    },
+    {
+      "date": "2026-11-01",
+      "total": 291
+    },
+    {
+      "date": "2026-11-02",
+      "total": 512
+    },
+    {
+      "date": "2026-11-03",
+      "total": 424
+    },
+    {
+      "date": "2026-11-04",
+      "total": 463
+    },
+    {
+      "date": "2026-11-05",
+      "total": 549
+    },
+    {
+      "date": "2026-11-06",
+      "total": 453
+    },
+    {
+      "date": "2026-11-07",
+      "total": 363
+    },
+    {
+      "date": "2026-11-08",
+      "total": 322
+    },
+    {
+      "date": "2026-11-09",
+      "total": 510
+    },
+    {
+      "date": "2026-11-10",
+      "total": 460
+    },
+    {
+      "date": "2026-11-11",
+      "total": 562
+    },
+    {
+      "date": "2026-11-12",
+      "total": 561
+    },
+    {
+      "date": "2026-11-13",
+      "total": 549
+    },
+    {
+      "date": "2026-11-14",
+      "total": 364
+    },
+    {
+      "date": "2026-11-15",
+      "total": 344
+    },
+    {
+      "date": "2026-11-16",
+      "total": 512
+    },
+    {
+      "date": "2026-11-17",
+      "total": 598
+    },
+    {
+      "date": "2026-11-18",
+      "total": 610
+    },
+    {
+      "date": "2026-11-19",
+      "total": 504
+    },
+    {
+      "date": "2026-11-20",
+      "total": 523
+    },
+    {
+      "date": "2026-11-21",
+      "total": 369
+    },
+    {
+      "date": "2026-11-22",
+      "total": 393
+    },
+    {
+      "date": "2026-11-23",
+      "total": 611
+    },
+    {
+      "date": "2026-11-24",
+      "total": 593
+    },
+    {
+      "date": "2026-11-25",
+      "total": 634
+    },
+    {
+      "date": "2026-11-26",
+      "total": 644
+    },
+    {
+      "date": "2026-11-27",
+      "total": 516
+    },
+    {
+      "date": "2026-11-28",
+      "total": 432
+    },
+    {
+      "date": "2026-11-29",
+      "total": 456
+    },
+    {
+      "date": "2026-11-30",
+      "total": 595
+    },
+    {
+      "date": "2026-12-01",
+      "total": 536
+    },
+    {
+      "date": "2026-12-02",
+      "total": 571
+    },
+    {
+      "date": "2026-12-03",
+      "total": 675
+    },
+    {
+      "date": "2026-12-04",
+      "total": 665
+    },
+    {
+      "date": "2026-12-05",
+      "total": 479
+    },
+    {
+      "date": "2026-12-06",
+      "total": 465
+    },
+    {
+      "date": "2026-12-07",
+      "total": 676
+    },
+    {
+      "date": "2026-12-08",
+      "total": 630
+    },
+    {
+      "date": "2026-12-09",
+      "total": 639
+    },
+    {
+      "date": "2026-12-10",
+      "total": 675
+    },
+    {
+      "date": "2026-12-11",
+      "total": 653
+    },
+    {
+      "date": "2026-12-12",
+      "total": 431
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xem trước bài viết - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/blog/blog-base.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/blog/pages/detail.css?v=1.0">
+    <style>
+        body { background: #E2E8F0; margin: 0; }
+        .preview-topbar {
+            position: sticky; top: 0; z-index: 50;
+            background: #FFFFFF; border-bottom: 1px solid #CBD5E1;
+            padding: 0.75rem 1.5rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+        }
+        .preview-stage { padding: 1.5rem 1rem 3rem; display: flex; justify-content: center; }
+        .preview-canvas {
+            width: 100%; background: #FFFFFF; border-radius: 20px;
+            padding: clamp(1.25rem, 3vw, 2.75rem);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+            transition: max-width 0.25s ease;
+        }
+        .preview-canvas--desktop { max-width: 1120px; }
+        .preview-canvas--tablet { max-width: 768px; }
+        .preview-canvas--mobile { max-width: 390px; }
+    </style>
+</head>
+<body>
+
+<div class="preview-topbar">
+    <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <span class="edu-preview-banner">Chế độ xem trước – chưa công khai</span>
+        <strong id="previewTopTitle" style="font-size:0.9rem;color:#0F172A;"></strong>
+    </div>
+    <div style="display:flex;align-items:center;gap:0.75rem;">
+        <div class="edu-tab-group" role="group" aria-label="Khung thiết bị">
+            <button type="button" class="edu-tab-btn is-active" data-preview-device="desktop">Desktop</button>
+            <button type="button" class="edu-tab-btn" data-preview-device="tablet">Tablet</button>
+            <button type="button" class="edu-tab-btn" data-preview-device="mobile">Mobile</button>
+        </div>
+        <button type="button" id="previewBackBtn" class="edu-btn edu-btn--secondary">Quay lại</button>
+    </div>
+</div>
+
+<main class="preview-stage" style="padding-top:1.5rem;">
+    <article class="preview-canvas preview-canvas--desktop" id="previewCanvas">
+        <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Xem trước bài viết</h1>
+    </article>
+</main>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/preview.js" defer></script>
+</body>
+</html>

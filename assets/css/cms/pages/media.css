@@ -1,0 +1,117 @@
+/**
+ * EduSoft Blog CMS - Media Library Styles
+ */
+.cms-media-quota-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.82rem;
+    color: #475569;
+}
+
+.cms-quota-track {
+    width: 140px;
+    height: 8px;
+    border-radius: 999px;
+    background: #E2E8F0;
+    overflow: hidden;
+}
+
+.cms-quota-fill {
+    height: 100%;
+    background: #0072FF;
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+.cms-quota-fill.is-warn {
+    background: #F59E0B;
+}
+
+.cms-quota-fill.is-danger {
+    background: #EF4444;
+}
+
+.cms-media-split {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.cms-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+    gap: 0.9rem;
+}
+
+.cms-media-tile {
+    border: 2px solid #E2E8F0;
+    border-radius: 14px;
+    background: #FFFFFF;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 0;
+    text-align: left;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.cms-media-tile:hover {
+    border-color: #93C5FD;
+    transform: translateY(-2px);
+}
+
+.cms-media-tile.is-selected {
+    border-color: #0072FF;
+    box-shadow: 0 0 0 3px rgba(0, 114, 255, 0.16);
+}
+
+.cms-media-tile img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+    background: #F1F5F9;
+}
+
+.cms-media-tile-info {
+    padding: 0.55rem 0.7rem;
+}
+
+.cms-media-tile-name {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #0F172A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cms-media-tile-meta {
+    font-size: 0.74rem;
+    color: #64748B;
+}
+
+.cms-media-inspector {
+    position: sticky;
+    top: calc(var(--cms-topbar-h) + 1rem);
+}
+
+.cms-media-inspector-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    margin-bottom: 1rem;
+    background: #F1F5F9;
+}
+
+@media (max-width: 991px) {
+    .cms-media-split {
+        grid-template-columns: 1fr;
+    }
+    .cms-media-inspector {
+        position: static;
+    }
+}

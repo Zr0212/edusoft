@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách người dùng - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body" data-cms-page="users-list">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title">Danh sách người dùng</h1>
+                <p class="cms-page-subtitle">Quản lý tài khoản biên tập viên, tác giả, cộng tác viên và trạng thái truy cập.</p>
+            </div>
+            <div class="cms-toolbar-group">
+                <a href="phan-quyen.html" class="edu-btn edu-btn--secondary">Ma trận phân quyền</a>
+                <a href="nguoi-dung-soan.html" class="edu-btn edu-btn--primary">+ Thêm người dùng</a>
+            </div>
+        </div>
+
+        <section class="cms-card">
+            <div class="cms-toolbar">
+                <div class="cms-toolbar-group" style="flex:1;">
+                    <input type="search" id="usersSearchInput" class="cms-input" placeholder="Tìm theo tên hoặc email..." style="min-width:220px;flex:1;max-width:340px;" aria-label="Tìm người dùng">
+                    <select id="usersRoleFilter" class="cms-select" aria-label="Lọc theo vai trò">
+                        <option value="">Tất cả vai trò</option>
+                        <option value="admin">Quản trị viên</option>
+                        <option value="editor">Biên tập viên</option>
+                        <option value="author">Tác giả</option>
+                        <option value="contributor">Cộng tác viên</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="usersTableArea"></div>
+        </section>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/users.js" defer></script>
+</body>
+</html>

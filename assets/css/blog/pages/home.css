@@ -1,0 +1,504 @@
+/**
+ * EduSoft Blog Home (A1) Stylesheet
+ * Aligned pixel-by-pixel with the 5 design reference screenshots:
+ * 1. Blue Rounded Hero + Overlapping Horizontal Featured Carousel
+ * 2. "Bài đăng mới" Bento Grid (1 Large Overlay Card + 4 Vertical Cards)
+ * 3. "Dành cho bạn" 2x2 Horizontal Cards with Outline Pill Read-More
+ * 4. "Học tập thông minh" Cloud CTA Banner
+ * 5. Category Showcase Grids (3x2) & Blue Stats Strip ("300+ / 100k+")
+ */
+
+/* ==================== 1. HERO + FEATURED CAROUSEL ==================== */
+.blog-home-hero-wrap {
+    padding-top: 0.35rem;
+    padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.blog-hero-box {
+    background: var(--blog-gradient);
+    border-radius: 24px;
+    padding: clamp(2.5rem, 5vw, 4.25rem) 0 clamp(1.75rem, 3.5vw, 2.5rem);
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-hero-header {
+    text-align: center;
+    padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.blog-hero-title {
+    font-size: clamp(2.25rem, 4.8vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    margin: 0 0 0.85rem;
+}
+
+.blog-hero-subtitle {
+    font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.92);
+    max-width: 640px;
+    margin: 0 auto 1.35rem;
+    font-weight: 400;
+}
+
+/* Featured Horizontal Carousel inside lower Hero */
+.blog-featured-carousel-wrap {
+    position: relative;
+}
+
+.blog-featured-track {
+    display: flex;
+    gap: 1.15rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: clamp(1.25rem, 3.5vw, 2.5rem);
+    padding: 0.25rem clamp(1.25rem, 3.5vw, 2.5rem);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-behavior: smooth;
+}
+
+.blog-featured-track::-webkit-scrollbar {
+    display: none;
+}
+
+.blog-featured-card {
+    flex: 0 0 calc((100% - 2.3rem) / 2.28);
+    min-width: 390px;
+    scroll-snap-align: start;
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: 146px 1fr;
+    gap: 1rem;
+    align-items: stretch;
+    color: var(--blog-title);
+    box-shadow: 0 12px 30px rgba(8, 35, 130, 0.14);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog-featured-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 36px rgba(8, 35, 130, 0.2);
+}
+
+.blog-featured-thumb-link {
+    display: block;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--blog-thumb-bg);
+    min-height: 146px;
+}
+
+.blog-featured-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-featured-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0.25rem 0.25rem 0.25rem 0;
+    min-width: 0;
+}
+
+.blog-featured-title {
+    margin: 0 0 0.45rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--blog-title);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.blog-featured-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.blog-featured-title a:hover {
+    color: #0072FF;
+}
+
+.blog-featured-excerpt {
+    margin: 0 0 0.75rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--blog-muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.blog-featured-readmore {
+    margin-top: auto;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #0072FF;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.blog-featured-readmore:hover {
+    text-decoration: underline;
+}
+
+/* Carousel Prev / Next Controls on Desktop */
+.blog-carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: 0.85rem clamp(1.25rem, 3.5vw, 2.5rem) 0;
+}
+
+.blog-carousel-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.blog-carousel-btn:hover {
+    background: #FFFFFF;
+    color: #0072FF;
+}
+
+/* ==================== 2. BÀI ĐĂNG MỚI (BENTO GRID) ==================== */
+.blog-bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.blog-bento-featured {
+    grid-column: span 2;
+    background: var(--blog-card-bg);
+    border: 1px solid var(--blog-card-border);
+    border-radius: 16px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-bento-overlay-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    flex: 1;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(135deg, #0066E6 0%, #0072FF 100%);
+    text-decoration: none;
+}
+
+.blog-bento-overlay-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    transition: transform 0.45s ease;
+}
+
+.blog-bento-overlay-card:hover .blog-bento-overlay-img {
+    transform: scale(1.03);
+}
+
+.blog-bento-overlay-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 82, 204, 0.12) 0%, rgba(0, 72, 195, 0.65) 55%, rgba(0, 48, 145, 0.92) 100%);
+    z-index: 1;
+}
+
+.blog-bento-overlay-content {
+    position: relative;
+    z-index: 2;
+    padding: clamp(1.25rem, 2.5vw, 1.85rem);
+    color: #FFFFFF;
+}
+
+.blog-bento-overlay-meta {
+    font-size: 11.5px;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 0.45rem;
+    font-weight: 500;
+}
+
+.blog-bento-overlay-title {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.2rem, 1.9vw, 1.45rem);
+    font-weight: 600;
+    line-height: 1.3;
+    color: #FFFFFF;
+}
+
+.blog-bento-overlay-excerpt {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 440px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ==================== 3. DÀNH CHO BẠN (2x2 HORIZONTAL) ==================== */
+.blog-foryou-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.blog-foryou-card {
+    background: var(--blog-card-bg);
+    border: 1px solid var(--blog-card-border);
+    border-radius: 16px;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: 168px 1fr;
+    gap: 1.15rem;
+    align-items: stretch;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog-foryou-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+}
+
+.blog-foryou-thumb-link {
+    display: block;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--blog-thumb-bg);
+    min-height: 164px;
+}
+
+.blog-foryou-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-foryou-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0.25rem 0.25rem 0.25rem 0;
+    min-width: 0;
+}
+
+.blog-foryou-btn {
+    margin-top: auto;
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 3px 3px 3px 13px;
+    border-radius: 9999px;
+    border: 1px solid #0072FF;
+    background: #FFFFFF;
+    color: #0F172A;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.blog-foryou-btn:hover {
+    background: #0072FF;
+    color: #FFFFFF;
+}
+
+.blog-foryou-btn-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #0072FF;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.blog-foryou-btn:hover .blog-foryou-btn-icon {
+    background: #FFFFFF;
+    color: #0072FF;
+}
+
+/* ==================== 4. DẢI SỐ LIỆU ("EDUSOFT BLOG QUA NHỮNG CON SỐ") ==================== */
+.blog-stats-section {
+    padding: clamp(2rem, 4vw, 3.25rem) 0 clamp(3rem, 5vw, 4.5rem);
+}
+
+.blog-stats-banner {
+    background: var(--blog-stats-gradient);
+    border-radius: 20px;
+    padding: clamp(1.75rem, 3.5vw, 2.6rem) clamp(1.5rem, 4vw, 3.25rem);
+    color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr auto;
+    align-items: center;
+    gap: 1.5rem 2.25rem;
+}
+
+.blog-stats-heading {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+    font-weight: 600;
+    line-height: 1.35;
+    color: #FFFFFF;
+}
+
+.blog-stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.blog-stat-number {
+    font-size: clamp(1.85rem, 3vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #FFFFFF;
+}
+
+.blog-stat-label {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 400;
+}
+
+.blog-stats-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 5px 5px 5px 18px;
+    border-radius: 9999px;
+    background: #FFFFFF;
+    color: #0F172A;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.blog-stats-cta:hover {
+    transform: translateY(-1px);
+}
+
+.blog-stats-cta-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #0072FF;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+/* ==================== RESPONSIVE BREAKPOINTS ==================== */
+@media (max-width: 991px) {
+    .blog-bento-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .blog-bento-featured {
+        grid-column: span 2;
+    }
+    .blog-foryou-grid {
+        grid-template-columns: 1fr;
+    }
+    .blog-stats-banner {
+        grid-template-columns: 1fr 1fr;
+    }
+    .blog-stats-heading {
+        grid-column: span 2;
+    }
+    .blog-stats-cta {
+        grid-column: span 2;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 767px) {
+    .blog-hero-box {
+        border-radius: 18px;
+        padding: 2rem 0 1.5rem;
+    }
+    .blog-featured-card {
+        flex: 0 0 84%;
+        min-width: 280px;
+        grid-template-columns: 112px 1fr;
+        gap: 0.85rem;
+    }
+    .blog-featured-thumb-link {
+        min-height: 112px;
+    }
+    .blog-carousel-controls {
+        display: none;
+    }
+    .blog-bento-grid {
+        grid-template-columns: 1fr;
+    }
+    .blog-bento-featured {
+        grid-column: span 1;
+    }
+    .blog-bento-overlay-card {
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 575px) {
+    .blog-foryou-card {
+        grid-template-columns: 1fr;
+    }
+    .blog-foryou-thumb-link {
+        min-height: 175px;
+    }
+    .blog-stats-banner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .blog-stats-heading,
+    .blog-stats-cta {
+        grid-column: span 1;
+        justify-self: center;
+    }
+}

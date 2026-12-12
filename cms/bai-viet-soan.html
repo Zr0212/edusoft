@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soạn thảo bài viết - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/pages/editor.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title" id="editorHeading">Thêm bài viết mới</h1>
+                <span class="cms-autosave-status" id="editorAutosaveStatus">Tự động lưu nháp mỗi 30 giây</span>
+            </div>
+            <div class="cms-toolbar-group">
+                <a href="bai-viet.html" class="edu-btn edu-btn--secondary">← Danh sách</a>
+                <button type="button" class="edu-btn edu-btn--secondary" id="previewPopupBtn">Xem trước nhanh</button>
+                <button type="button" class="edu-btn edu-btn--secondary" id="previewTabBtn">Mở trang xem trước</button>
+                <button type="button" class="edu-btn edu-btn--secondary" id="saveDraftBtn">Lưu nháp</button>
+                <button type="button" class="edu-btn edu-btn--primary" id="publishPostBtn">Xuất bản</button>
+            </div>
+        </div>
+
+        <div class="cms-bulk-bar" id="autosaveRecoveryBanner" hidden>
+            <span>Phát hiện bản nháp được lưu tự động trước đó trong trình duyệt.</span>
+            <div class="cms-toolbar-group">
+                <button type="button" class="edu-btn edu-btn--primary" data-restore-autosave>Khôi phục</button>
+                <button type="button" class="edu-btn edu-btn--secondary" data-dismiss-autosave>Bỏ qua</button>
+            </div>
+        </div>
+
+        <div id="editorShellInner" class="cms-editor-grid">
+            <!-- Left Column: Title, Slug, Rich Text Editor, Excerpt -->
+            <div class="cms-editor-main">
+                <section class="cms-card">
+                    <div class="cms-field">
+                        <label class="cms-label" for="postTitleInput">Tiêu đề bài viết <span style="color:#EF4444;">*</span></label>
+                        <input type="text" id="postTitleInput" class="cms-input cms-title-input" placeholder="Nhập tiêu đề bài viết...">
+                    </div>
+                    <div class="cms-slug-row">
+                        <label for="postSlugInput">Slug:</label>
+                        <span>/blog/chi-tiet.html?slug=</span>
+                        <input type="text" id="postSlugInput" class="cms-input" placeholder="duong-dan-bai-viet">
+                    </div>
+                </section>
+
+                <section class="cms-card" style="padding:0;overflow:hidden;">
+                    <div class="cms-rte-wrapper" style="border:none;">
+                        <div class="cms-rte-toolbar" id="rteToolbar" role="toolbar" aria-label="Công cụ định dạng văn bản">
+                            <button type="button" class="cms-rte-btn" data-cmd="h2" title="Tiêu đề H2">H2</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="h3" title="Tiêu đề H3">H3</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="p" title="Đoạn văn">P</button>
+                            <span class="cms-rte-sep"></span>
+                            <button type="button" class="cms-rte-btn" data-cmd="bold" title="In đậm"><strong>B</strong></button>
+                            <button type="button" class="cms-rte-btn" data-cmd="italic" title="In nghiêng"><em>I</em></button>
+                            <button type="button" class="cms-rte-btn" data-cmd="underline" title="Gạch chân"><u>U</u></button>
+                            <span class="cms-rte-sep"></span>
+                            <button type="button" class="cms-rte-btn" data-cmd="insertUnorderedList" title="Danh sách dấu chấm">• List</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="insertOrderedList" title="Danh sách đánh số">1. List</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="blockquote" title="Trích dẫn">“Trích”</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="insertCode" title="Khối mã">&lt;code&gt;</button>
+                            <span class="cms-rte-sep"></span>
+                            <button type="button" class="cms-rte-btn" data-cmd="createLink" title="Chèn liên kết">Link</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="insertImage" title="Chèn ảnh từ Media">Ảnh</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="insertTable" title="Chèn bảng">Bảng</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="hr" title="Đường kẻ ngang">—</button>
+                            <span class="cms-rte-sep"></span>
+                            <button type="button" class="cms-rte-btn" data-cmd="undo" title="Hoàn tác">↶</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="redo" title="Làm lại">↷</button>
+                            <button type="button" class="cms-rte-btn" data-cmd="toggleSource" style="margin-left:auto;" title="Chế độ HTML">HTML</button>
+                        </div>
+                        <div class="cms-rte-surface" id="rteSurface" contenteditable="true" aria-label="Nội dung bài viết"></div>
+                        <textarea class="cms-rte-source" id="rteSource" hidden aria-label="Mã nguồn HTML bài viết"></textarea>
+                    </div>
+                </section>
+
+                <section class="cms-card">
+                    <div class="cms-field" style="margin-bottom:0;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <label class="cms-label" for="postExcerptInput">Mô tả ngắn (Excerpt)</label>
+                            <span class="cms-help-text" id="excerptCounter">0 / 200</span>
+                        </div>
+                        <textarea id="postExcerptInput" class="cms-textarea" rows="3" maxlength="200" placeholder="Tóm tắt ngắn gọn nội dung hiển thị trên thẻ bài viết..."></textarea>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Publish Box, Category, Tags, Featured Image, SEO -->
+            <aside class="cms-editor-aside">
+                <section class="cms-card">
+                    <h2 class="cms-card-title" style="margin-bottom:0.9rem;">Xuất bản</h2>
+                    <div class="cms-field">
+                        <label class="cms-label" for="postStatusSelect">Trạng thái</label>
+                        <select id="postStatusSelect" class="cms-select">
+                            <option value="draft">Bản nháp (Draft)</option>
+                            <option value="published">Đã xuất bản (Published)</option>
+                            <option value="scheduled">Đặt lịch (Scheduled)</option>
+                            <option value="archived">Lưu trữ (Archived)</option>
+                        </select>
+                    </div>
+                    <div class="cms-field" id="scheduledAtRow" hidden>
+                        <label class="cms-label" for="postScheduledAt">Thời gian xuất bản dự kiến</label>
+                        <input type="datetime-local" id="postScheduledAt" class="cms-input">
+                    </div>
+                    <label id="featuredCheckboxRow" style="display:flex;align-items:center;gap:0.5rem;font-size:0.875rem;font-weight:500;cursor:pointer;">
+                        <input type="checkbox" id="postFeaturedCb">
+                        <span>Đưa lên mục Bài nổi bật trang chủ</span>
+                    </label>
+                </section>
+
+                <section class="cms-card">
+                    <h2 class="cms-card-title" style="margin-bottom:0.85rem;">Danh mục <span style="color:#EF4444;">*</span></h2>
+                    <div class="cms-radio-list" id="editorCategoriesList"></div>
+                </section>
+
+                <section class="cms-card">
+                    <h2 class="cms-card-title" style="margin-bottom:0.85rem;">Tags</h2>
+                    <div class="cms-tag-pills" id="editorTagPills"></div>
+                    <div style="display:flex;gap:0.4rem;">
+                        <input type="text" id="editorTagInput" list="editorTagSuggestions" class="cms-input" placeholder="Nhập tên tag..." style="flex:1;min-width:0;">
+                        <button type="button" id="editorAddTagBtn" class="edu-btn edu-btn--secondary" style="padding:0.5rem 0.85rem;">Thêm</button>
+                    </div>
+                    <datalist id="editorTagSuggestions"></datalist>
+                </section>
+
+                <section class="cms-card">
+                    <h2 class="cms-card-title" style="margin-bottom:0.85rem;">Ảnh đại diện</h2>
+                    <div class="cms-cover-preview" id="editorCoverPreview">
+                        <span>Chưa chọn ảnh đại diện</span>
+                    </div>
+                    <div style="display:flex;gap:0.5rem;">
+                        <button type="button" id="pickCoverBtn" class="edu-btn edu-btn--secondary" style="flex:1;">Chọn từ Media</button>
+                        <button type="button" id="clearCoverBtn" class="edu-btn edu-btn--ghost" hidden>Gỡ ảnh</button>
+                    </div>
+                </section>
+
+                <section class="cms-card">
+                    <h2 class="cms-card-title" style="margin-bottom:0.85rem;">Tối ưu SEO</h2>
+                    <div class="cms-field">
+                        <div style="display:flex;justify-content:space-between;">
+                            <label class="cms-label" for="seoTitleInput">SEO Title</label>
+                            <span class="cms-help-text" id="seoTitleCounter">0 / 60</span>
+                        </div>
+                        <input type="text" id="seoTitleInput" class="cms-input" maxlength="60" placeholder="Mặc định dùng tiêu đề bài">
+                    </div>
+                    <div class="cms-field" style="margin-bottom:0.5rem;">
+                        <div style="display:flex;justify-content:space-between;">
+                            <label class="cms-label" for="seoDescInput">SEO Description</label>
+                            <span class="cms-help-text" id="seoDescCounter">0 / 160</span>
+                        </div>
+                        <textarea id="seoDescInput" class="cms-textarea" rows="3" maxlength="160" placeholder="Mặc định dùng mô tả ngắn"></textarea>
+                    </div>
+                    <div class="cms-serp-preview">
+                        <div class="cms-serp-url" id="serpUrlPreview">https://edusoft.vn/blog/...</div>
+                        <div class="cms-serp-title" id="serpTitlePreview">Tiêu đề hiển thị trên Google</div>
+                        <div class="cms-serp-desc" id="serpDescPreview">Mô tả bài viết...</div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/editor.js" defer></script>
+</body>
+</html>

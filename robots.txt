@@ -2,5 +2,6 @@
 User-agent: *
 Allow: /
 Disallow: /egs.html
+Disallow: /cms/
 
 Sitemap: https://edusoft.vn/sitemap.xml

@@ -1,0 +1,63 @@
+/**
+ * EduSoft Blog List (A2) Stylesheet
+ */
+.blog-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+    flex-wrap: wrap;
+}
+
+.blog-toolbar .blog-chips-scroll {
+    flex: 1;
+    min-width: 0;
+}
+
+.blog-sort-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.blog-sort-label {
+    font-size: 0.85rem;
+    color: #64748B;
+    font-weight: 500;
+}
+
+.blog-sort-select {
+    padding: 0.5rem 0.9rem;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #0F172A;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.blog-list-hero-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.blog-list-hero-search {
+    width: min(360px, 100%);
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    .blog-list-hero-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .blog-list-hero-search {
+        width: 100%;
+    }
+}

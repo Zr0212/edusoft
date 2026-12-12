@@ -1,0 +1,115 @@
+/**
+ * EduSoft Blog CMS - Dashboard & Analytics Shared Styles
+ */
+.cms-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin-bottom: 1.5rem;
+}
+
+.cms-kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 1.2rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.cms-kpi-label {
+    font-size: 0.82rem;
+    color: #64748B;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.cms-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.15;
+}
+
+.cms-kpi-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    flex-shrink: 0;
+}
+
+.cms-kpi-icon--blue { background: #EFF6FF; color: #0072FF; }
+.cms-kpi-icon--green { background: #DCFCE7; color: #16A34A; }
+.cms-kpi-icon--amber { background: #FEF3C7; color: #D97706; }
+.cms-kpi-icon--purple { background: #F3E8FF; color: #7C3AED; }
+
+.cms-dash-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.cms-dash-bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.cms-chart-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.cms-chart-svg {
+    width: 100%;
+    min-width: 480px;
+    height: 240px;
+    display: block;
+}
+
+.cms-list-compact {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.cms-list-compact li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid #F1F5F9;
+    font-size: 0.875rem;
+}
+
+.cms-list-compact li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+    .cms-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cms-dash-grid,
+    .cms-dash-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .cms-kpi-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thêm / Chỉnh sửa người dùng - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body" data-cms-page="users-form">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title" id="userFormHeading">Thêm người dùng mới</h1>
+                <p class="cms-page-subtitle">Thiết lập thông tin cá nhân, vai trò và mật khẩu truy cập.</p>
+            </div>
+            <a href="nguoi-dung.html" class="edu-btn edu-btn--secondary">← Danh sách người dùng</a>
+        </div>
+
+        <section class="cms-card" id="userFormContainer" style="max-width:740px;">
+            <form id="cmsUserForm">
+                <div style="display:flex;align-items:center;gap:1.25rem;margin-bottom:1.5rem;flex-wrap:wrap;">
+                    <img id="userAvatarPreview" src="../assets/images/blog/avatar-default.svg" alt="Avatar" style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #E2E8F0;">
+                    <div style="flex:1;min-width:220px;">
+                        <label class="cms-label" for="userAvatarInput">Ảnh đại diện</label>
+                        <div style="display:flex;gap:0.5rem;margin-top:0.35rem;">
+                            <input type="text" id="userAvatarInput" class="cms-input" value="assets/images/blog/avatar-default.svg" style="flex:1;">
+                            <button type="button" id="pickUserAvatarBtn" class="edu-btn edu-btn--secondary">Chọn Media</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cms-form-grid-2">
+                    <div class="cms-field">
+                        <label class="cms-label" for="userNameInput">Họ tên <span style="color:#EF4444;">*</span></label>
+                        <input type="text" id="userNameInput" class="cms-input" required placeholder="Nguyễn Văn A">
+                    </div>
+                    <div class="cms-field">
+                        <label class="cms-label" for="userEmailInput">Email đăng nhập <span style="color:#EF4444;">*</span></label>
+                        <input type="email" id="userEmailInput" class="cms-input" required placeholder="ten@edusoft.vn">
+                    </div>
+                </div>
+
+                <div class="cms-form-grid-2">
+                    <div class="cms-field">
+                        <label class="cms-label" for="userRoleSelect">Vai trò</label>
+                        <select id="userRoleSelect" class="cms-select"></select>
+                    </div>
+                    <div class="cms-field">
+                        <label class="cms-label" for="userStatusSelect">Trạng thái tài khoản</label>
+                        <select id="userStatusSelect" class="cms-select">
+                            <option value="active">Hoạt động</option>
+                            <option value="locked">Khóa tài khoản</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="cms-field">
+                    <label class="cms-label" for="userPasswordInput">Mật khẩu <span id="userPasswordHint" class="cms-help-text">(Tối thiểu 6 ký tự)</span></label>
+                    <input type="password" id="userPasswordInput" class="cms-input" autocomplete="new-password" placeholder="Nhập mật khẩu...">
+                    <span id="userPassStrengthText" class="cms-help-text"></span>
+                </div>
+
+                <div class="cms-field">
+                    <label class="cms-label" for="userBioInput">Giới thiệu ngắn (hiển thị dưới bài viết)</label>
+                    <textarea id="userBioInput" class="cms-textarea" rows="3" placeholder="Vai trò chuyên môn hoặc mô tả ngắn về tác giả..."></textarea>
+                </div>
+
+                <div style="display:flex;gap:0.75rem;justify-content:flex-end;">
+                    <a href="nguoi-dung.html" class="edu-btn edu-btn--secondary">Hủy</a>
+                    <button type="submit" id="saveUserSubmitBtn" class="edu-btn edu-btn--primary">Lưu người dùng</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/users.js" defer></script>
+</body>
+</html>

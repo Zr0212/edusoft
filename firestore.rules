@@ -1,0 +1,134 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Tai khoan Quan tri vien goc (khoi tao lan dau truoc khi co collection users/roles)
+    function isBootstrapAdmin() {
+      return isSignedIn() && request.auth.uid == 'ay1uP7BaE0NyagnuRfdw1JzWNoq1';
+    }
+
+    function userDocExists() {
+      return exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function userData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function isActiveUser() {
+      return isBootstrapAdmin() || (isSignedIn() && userDocExists() && userData().status == 'active');
+    }
+
+    function userRole() {
+      return isBootstrapAdmin() ? 'admin' : userData().roleId;
+    }
+
+    function hasRole(allowedRoles) {
+      return isActiveUser() && (userRole() in allowedRoles);
+    }
+
+    // ===== POSTS =====
+    match /posts/{postId} {
+      // Khach public chi doc duoc bai da xuat ban
+      allow read: if resource.data.status == 'published' || isActiveUser();
+
+      // Tao bai: moi thanh vien active; Contributor chi duoc luu 'draft'
+      allow create: if isActiveUser()
+        && request.resource.data.authorId == request.auth.uid
+        && (hasRole(['admin', 'editor', 'author']) || request.resource.data.status == 'draft');
+
+      // Cap nhat bai: Admin/Editor sua moi bai; Author/Contributor chi sua bai cua minh
+      // Hoac khach public chi duoc tang truong views (+1)
+      allow update: if (
+        hasRole(['admin', 'editor'])
+        || (hasRole(['author']) && resource.data.authorId == request.auth.uid)
+        || (hasRole(['contributor']) && resource.data.authorId == request.auth.uid && resource.data.status == 'draft' && request.resource.data.status == 'draft')
+        || (
+          resource.data.status == 'published'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['views'])
+          && request.resource.data.views == resource.data.views + 1
+        )
+      );
+
+      allow delete: if hasRole(['admin', 'editor'])
+        || (hasRole(['author']) && resource.data.authorId == request.auth.uid)
+        || (hasRole(['contributor']) && resource.data.authorId == request.auth.uid && resource.data.status == 'draft');
+    }
+
+    // ===== CATEGORIES & TAGS =====
+    match /categories/{catId} {
+      allow read: if true;
+      allow write: if hasRole(['admin', 'editor']);
+    }
+
+    match /tags/{tagId} {
+      allow read: if true;
+      allow write: if hasRole(['admin', 'editor']);
+    }
+
+    // ===== MEDIA =====
+    match /media/{mediaId} {
+      allow read: if true;
+      allow create, update: if hasRole(['admin', 'editor', 'author']);
+      allow delete: if hasRole(['admin', 'editor']);
+    }
+
+    // ===== COMMENTS =====
+    match /comments/{commentId} {
+      allow read: if resource.data.status == 'approved' || hasRole(['admin', 'editor']);
+      // Khach public gui binh luan moi khong duoc tu duyet neu chua qua he thong duyet
+      allow create: if hasRole(['admin', 'editor'])
+        || (
+          request.resource.data.keys().hasAll(['postId', 'authorName', 'authorEmail', 'content', 'status', 'createdAt'])
+          && request.resource.data.status in ['pending', 'spam', 'approved']
+        );
+      allow update, delete: if hasRole(['admin', 'editor']);
+    }
+
+    // ===== AUTHORS PUBLIC PROJECTION (ten, avatar, bio - khong lo email/trang thai noi bo) =====
+    match /authorsPublic/{authorId} {
+      allow read: if true;
+      allow write: if hasRole(['admin']) || (isActiveUser() && request.auth.uid == authorId);
+    }
+
+    // ===== USERS (PRIVATE STAFF DATA) =====
+    match /users/{userId} {
+      allow read: if hasRole(['admin']) || (isSignedIn() && request.auth.uid == userId) || isActiveUser();
+      allow create, delete: if hasRole(['admin']) || isBootstrapAdmin();
+      allow update: if hasRole(['admin']) || isBootstrapAdmin()
+        || (
+          isSignedIn()
+          && request.auth.uid == userId
+          && request.resource.data.roleId == resource.data.roleId
+          && request.resource.data.status == resource.data.status
+        );
+    }
+
+    // ===== ROLES & SETTINGS =====
+    match /roles/{roleId} {
+      allow read: if isSignedIn();
+      allow write: if hasRole(['admin']) || isBootstrapAdmin();
+    }
+
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if hasRole(['admin']) || isBootstrapAdmin();
+    }
+
+    // ===== ANALYTICS & ACTIVITY LOGS =====
+    match /viewsDaily/{dayId} {
+      allow read: if isActiveUser();
+      allow create, update: if true;
+      allow delete: if hasRole(['admin']);
+    }
+
+    match /activities/{actId} {
+      allow read, create: if isActiveUser();
+      allow delete: if hasRole(['admin']);
+    }
+  }
+}

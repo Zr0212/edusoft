@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng quan - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/pages/dashboard.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title">Tổng quan Blog</h1>
+                <p class="cms-page-subtitle">Theo dõi hiệu suất bài viết, lượt xem 30 ngày và hoạt động biên tập.</p>
+            </div>
+            <a href="bai-viet-soan.html" class="edu-btn edu-btn--primary">
+                <iconify-icon icon="ph:plus-bold"></iconify-icon>
+                <span>Viết bài mới</span>
+            </a>
+        </div>
+        <div id="dashboardBody"></div>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/dashboard.js" defer></script>
+</body>
+</html>

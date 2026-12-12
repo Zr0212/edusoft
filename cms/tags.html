@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Tags - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body" data-cms-page="tags">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title">Quản lý Tags</h1>
+                <p class="cms-page-subtitle">Thêm nhanh, sửa inline, gộp các tag trùng nghĩa hoặc xóa hàng loạt.</p>
+            </div>
+        </div>
+
+        <section class="cms-card" style="margin-bottom:1.25rem;">
+            <form id="quickCreateTagForm" style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+                <input type="text" id="quickTagNameInput" class="cms-input" placeholder="Nhập tên Tag mới để thêm nhanh..." style="flex:1;min-width:220px;" required>
+                <button type="submit" class="edu-btn edu-btn--primary">+ Thêm Tag</button>
+            </form>
+        </section>
+
+        <section class="cms-card">
+            <div class="cms-toolbar">
+                <input type="search" id="tagsSearchInput" class="cms-input" placeholder="Tìm theo tên hoặc slug tag..." style="min-width:240px;" aria-label="Tìm tag">
+            </div>
+
+            <div class="cms-bulk-bar" id="tagsBulkBar" hidden>
+                <span>Đã chọn <strong id="tagsSelectedCount">0</strong> tag</span>
+                <div class="cms-toolbar-group">
+                    <button type="button" class="edu-btn edu-btn--secondary" id="mergeTagsBtn">Gộp Tags</button>
+                    <button type="button" class="edu-btn edu-btn--danger" id="bulkDeleteTagsBtn">Xóa đã chọn</button>
+                </div>
+            </div>
+
+            <div id="tagsTableArea"></div>
+        </section>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/taxonomy.js" defer></script>
+</body>
+</html>

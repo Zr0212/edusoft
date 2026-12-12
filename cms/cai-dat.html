@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cài đặt hệ thống - Edusoft Blog CMS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-body">
+
+<div id="cmsShellRoot">
+    <main id="cmsPageContent">
+        <div class="cms-page-header">
+            <div>
+                <h1 class="cms-page-title">Cài đặt hệ thống</h1>
+                <p class="cms-page-subtitle">Cấu hình thông tin Blog, hiển thị, kiểm duyệt bình luận, SEO mặc định và sao lưu dữ liệu.</p>
+            </div>
+        </div>
+
+        <section class="cms-card">
+            <div class="cms-tabs" role="tablist" aria-label="Nhóm cài đặt">
+                <button type="button" class="cms-tab-link is-active" data-setting-tab="general">Chung &amp; Hiển thị</button>
+                <button type="button" class="cms-tab-link" data-setting-tab="comments">Bình luận &amp; SEO</button>
+                <button type="button" class="cms-tab-link" data-setting-tab="account">Tài khoản của tôi</button>
+                <button type="button" class="cms-tab-link" data-setting-tab="backup">Sao lưu &amp; Dữ liệu mẫu</button>
+            </div>
+
+            <form id="settingsMainForm">
+                <div data-setting-pane="general">
+                    <div class="cms-form-grid-2" style="max-width:860px;">
+                        <div class="cms-field">
+                            <label class="cms-label" for="setSiteName">Tên Blog</label>
+                            <input type="text" id="setSiteName" class="cms-input" required>
+                        </div>
+                        <div class="cms-field">
+                            <label class="cms-label" for="setPostsPerPage">Số bài mỗi trang (Danh sách / Tìm kiếm)</label>
+                            <input type="number" id="setPostsPerPage" class="cms-input" min="3" max="30">
+                        </div>
+                    </div>
+
+                    <div class="cms-field" style="max-width:860px;">
+                        <label class="cms-label" for="setSiteDesc">Mô tả ngắn Blog</label>
+                        <textarea id="setSiteDesc" class="cms-textarea" rows="2"></textarea>
+                    </div>
+
+                    <div class="cms-form-grid-2" style="max-width:860px;">
+                        <div class="cms-field">
+                            <label class="cms-label" for="setLogo">Đường dẫn Logo</label>
+                            <div style="display:flex;gap:0.5rem;">
+                                <input type="text" id="setLogo" class="cms-input" style="flex:1;" placeholder="assets/images/common/logo.png">
+                                <button type="button" id="pickLogoBtn" class="edu-btn edu-btn--secondary">Chọn</button>
+                            </div>
+                        </div>
+                        <div class="cms-field">
+                            <label class="cms-label" for="setFavicon">Đường dẫn Favicon</label>
+                            <div style="display:flex;gap:0.5rem;">
+                                <input type="text" id="setFavicon" class="cms-input" style="flex:1;" placeholder="assets/images/common/logo.png">
+                                <button type="button" id="pickFaviconBtn" class="edu-btn edu-btn--secondary">Chọn</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cms-form-grid-3" style="max-width:860px;">
+                        <div class="cms-field">
+                            <label class="cms-label" for="setFeaturedCount">Số bài nổi bật trang chủ</label>
+                            <input type="number" id="setFeaturedCount" class="cms-input" min="1" max="12">
+                        </div>
+                        <div class="cms-field">
+                            <label class="cms-label" for="setStatPostsLabel">Nhãn số bài viết trang chủ</label>
+                            <input type="text" id="setStatPostsLabel" class="cms-input" placeholder="300+">
+                        </div>
+                        <div class="cms-field">
+                            <label class="cms-label" for="setStatReadersLabel">Nhãn người đọc/tháng</label>
+                            <input type="text" id="setStatReadersLabel" class="cms-input" placeholder="100k+">
+                        </div>
+                    </div>
+                </div>
+
+                <div data-setting-pane="comments" hidden>
+                    <div style="max-width:760px;display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.25rem;">
+                        <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-weight:500;">
+                            <input type="checkbox" id="setAllowComments">
+                            <span>Cho phép độc giả gửi bình luận dưới bài viết</span>
+                        </label>
+                        <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-weight:500;">
+                            <input type="checkbox" id="setModerateComments">
+                            <span>Bình luận mới phải chờ quản trị viên duyệt trước khi hiển thị công khai</span>
+                        </label>
+                    </div>
+
+                    <div class="cms-field" style="max-width:760px;">
+                        <label class="cms-label" for="setBlockedWords">Danh sách từ khóa chặn (tự động đưa vào Spam, phân tách bằng dấu phẩy)</label>
+                        <input type="text" id="setBlockedWords" class="cms-input" placeholder="abc-spam, casino, ...">
+                    </div>
+
+                    <div class="cms-field" style="max-width:760px;">
+                        <label class="cms-label" for="setSeoTitle">SEO Title mặc định</label>
+                        <input type="text" id="setSeoTitle" class="cms-input">
+                    </div>
+
+                    <div class="cms-field" style="max-width:760px;">
+                        <label class="cms-label" for="setSeoDesc">SEO Description mặc định</label>
+                        <textarea id="setSeoDesc" class="cms-textarea" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <div style="margin-top:0.5rem;" id="settingsSaveBar">
+                    <button type="submit" id="saveSettingsBtn" class="edu-btn edu-btn--primary">Lưu cài đặt cấu hình</button>
+                </div>
+            </form>
+
+            <div data-setting-pane="account" hidden style="max-width:520px;margin-top:1rem;">
+                <h2 class="cms-card-title" style="margin-bottom:1rem;">Đổi mật khẩu tài khoản đang đăng nhập</h2>
+                <form id="changePasswordForm">
+                    <div class="cms-field">
+                        <label class="cms-label" for="myOldPassword">Mật khẩu hiện tại *</label>
+                        <input type="password" id="myOldPassword" class="cms-input" required>
+                    </div>
+                    <div class="cms-field">
+                        <label class="cms-label" for="myNewPassword">Mật khẩu mới *</label>
+                        <input type="password" id="myNewPassword" class="cms-input" required>
+                        <span id="myPassStrength" class="cms-help-text"></span>
+                    </div>
+                    <div class="cms-field">
+                        <label class="cms-label" for="myConfirmPassword">Xác nhận mật khẩu mới *</label>
+                        <input type="password" id="myConfirmPassword" class="cms-input" required>
+                    </div>
+                    <button type="submit" class="edu-btn edu-btn--primary">Cập nhật mật khẩu</button>
+                </form>
+            </div>
+
+            <div data-setting-pane="backup" hidden style="max-width:680px;margin-top:1rem;">
+                <div style="padding:1rem;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;margin-bottom:1.25rem;">
+                    <strong>Trạng thái cơ sở dữ liệu:</strong>
+                    <div id="settingsQuotaText" class="cms-help-text" style="margin-top:0.35rem;font-size:0.88rem;"></div>
+                </div>
+                <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+                    <button type="button" id="exportBackupBtn" class="edu-btn edu-btn--secondary">Xuất tệp sao lưu (.json)</button>
+                    <label class="edu-btn edu-btn--secondary" style="cursor:pointer;">
+                        <input type="file" id="importBackupInput" accept="application/json" hidden>
+                        <span>Nhập khôi phục (.json)</span>
+                    </label>
+                    <button type="button" id="resetSeedBtn" class="edu-btn edu-btn--primary">Đẩy dữ liệu mẫu (blog-seed.json) lên Firestore</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/cms-shell.js" defer></script>
+<script src="../assets/js/cms/settings.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/**
+ * EduSoft Blog CMS - Login Page Styles
+ */
+body.cms-login-body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #EFF6FF 0%, #F5F7FB 50%, #E0F2FE 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+}
+
+.cms-login-card {
+    width: min(440px, 100%);
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: clamp(1.75rem, 4vw, 2.5rem);
+    box-shadow: 0 24px 55px rgba(11, 63, 220, 0.1);
+}
+
+.cms-login-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+    text-decoration: none;
+}
+
+.cms-login-brand img {
+    height: 40px;
+}
+
+.cms-login-title {
+    margin: 0 0 0.4rem;
+    text-align: center;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.cms-login-subtitle {
+    margin: 0 0 1.75rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #64748B;
+}
+
+.cms-password-wrap {
+    position: relative;
+}
+
+.cms-password-wrap .cms-input {
+    width: 100%;
+    padding-right: 2.75rem;
+}
+
+.cms-password-toggle {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: transparent;
+    color: #64748B;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.cms-password-toggle:hover {
+    background: #F1F5F9;
+    color: #0F172A;
+}
+
+.cms-login-alert {
+    padding: 0.75rem 0.9rem;
+    border-radius: 10px;
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #B91C1C;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.cms-demo-box {
+    margin-top: 1.5rem;
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    background: #F8FAFC;
+    border: 1px dashed #CBD5E1;
+    font-size: 0.8rem;
+    color: #475569;
+}
+
+.cms-demo-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.55rem;
+}
+
+.cms-demo-btn {
+    padding: 0.25rem 0.55rem;
+    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #0072FF;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cms-demo-btn:hover {
+    background: #EFF6FF;
+    border-color: #0072FF;
+}

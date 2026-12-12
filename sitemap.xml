@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edusoft.vn/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23,5 +23,43 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <!-- Blog Website (Public) -->
+  <url>
+    <loc>https://edusoft.vn/blog/index.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://edusoft.vn/blog/bai-viet.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://edusoft.vn/blog/danh-muc.html?slug=chuyen-doi-so</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Ghi chu SEO: Cac bai chi tiet hien dung query ?slug= do kien truc web tinh. Khi co backend/SSG, nen chuyen sang URL tinh /blog/<slug> de toi uu index. -->
+  <url>
+    <loc>https://edusoft.vn/blog/chi-tiet.html?slug=nhip-dap-ky-nguyen-so</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://edusoft.vn/blog/chi-tiet.html?slug=tu-van-phong-truyen-thong-den-khong-gian-lam-viec-so</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://edusoft.vn/blog/chi-tiet.html?slug=cong-nghe-giao-duc-tu-thuc-tien-den-thanh-cong</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

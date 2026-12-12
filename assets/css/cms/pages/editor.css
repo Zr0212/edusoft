@@ -1,0 +1,244 @@
+/**
+ * EduSoft Blog CMS - Post Authoring Editor Styles
+ */
+.cms-editor-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.cms-editor-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.cms-editor-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.cms-title-input {
+    font-size: 1.35rem;
+    font-weight: 700;
+    padding: 0.75rem 1rem;
+    width: 100%;
+}
+
+.cms-slug-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: #64748B;
+}
+
+.cms-slug-row input {
+    flex: 1;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.82rem;
+}
+
+/* Rich Text Editor Toolbar & Surface */
+.cms-rte-wrapper {
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #FFFFFF;
+}
+
+.cms-rte-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    padding: 0.55rem 0.75rem;
+    background: #F8FAFC;
+    border-bottom: 1px solid #E2E8F0;
+    position: sticky;
+    top: var(--cms-topbar-h);
+    z-index: 15;
+}
+
+.cms-rte-btn {
+    height: 32px;
+    min-width: 32px;
+    padding: 0 0.5rem;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #334155;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+}
+
+.cms-rte-btn:hover {
+    background: #E2E8F0;
+    color: #0F172A;
+}
+
+.cms-rte-btn.is-active {
+    background: #DBEAFE;
+    color: #0072FF;
+}
+
+.cms-rte-sep {
+    width: 1px;
+    height: 20px;
+    background: #CBD5E1;
+    margin: 0 0.2rem;
+}
+
+.cms-rte-surface {
+    min-height: 420px;
+    max-height: 680px;
+    overflow-y: auto;
+    padding: 1.25rem 1.35rem;
+    font-size: 0.98rem;
+    line-height: 1.7;
+    color: #1E293B;
+    outline: none;
+}
+
+.cms-rte-surface h2 { font-size: 1.35rem; margin: 1.25rem 0 0.65rem; color: #0F172A; }
+.cms-rte-surface h3 { font-size: 1.15rem; margin: 1rem 0 0.5rem; color: #0F172A; }
+.cms-rte-surface p { margin: 0 0 0.9rem; }
+.cms-rte-surface ul,
+.cms-rte-surface ol { padding-left: 1.4rem; margin: 0 0 0.9rem; list-style: revert; }
+.cms-rte-surface blockquote {
+    border-left: 4px solid #0072FF;
+    background: #F0F7FF;
+    padding: 0.75rem 1rem;
+    margin: 1rem 0;
+}
+.cms-rte-surface pre {
+    background: #0F172A;
+    color: #E2E8F0;
+    padding: 0.85rem;
+    border-radius: 8px;
+}
+.cms-rte-surface img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 0.75rem 0;
+}
+.cms-rte-surface table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.85rem 0;
+}
+.cms-rte-surface th,
+.cms-rte-surface td {
+    border: 1px solid #CBD5E1;
+    padding: 0.45rem 0.65rem;
+}
+
+.cms-rte-source {
+    width: 100%;
+    min-height: 420px;
+    padding: 1rem;
+    border: none;
+    outline: none;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    background: #0F172A;
+    color: #E2E8F0;
+    resize: vertical;
+}
+
+/* Aside Controls */
+.cms-radio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-height: 210px;
+    overflow-y: auto;
+}
+
+.cms-radio-item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.cms-tag-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+}
+
+.cms-tag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background: #EFF6FF;
+    color: #0072FF;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.cms-tag-chip button {
+    border: none;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-weight: 700;
+    padding: 0;
+}
+
+.cms-cover-preview {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    border: 1px dashed #CBD5E1;
+    background: #F8FAFC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+    color: #94A3B8;
+    font-size: 0.85rem;
+}
+
+.cms-cover-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cms-serp-preview {
+    padding: 0.85rem;
+    border-radius: 10px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    margin-top: 0.75rem;
+}
+
+.cms-serp-url { font-size: 0.75rem; color: #15803D; margin-bottom: 0.2rem; word-break: break-all; }
+.cms-serp-title { font-size: 0.95rem; font-weight: 600; color: #1A0DAB; margin-bottom: 0.2rem; }
+.cms-serp-desc { font-size: 0.8rem; color: #475569; line-height: 1.45; }
+
+.cms-autosave-status {
+    font-size: 0.78rem;
+    color: #64748B;
+}
+
+@media (max-width: 1024px) {
+    .cms-editor-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập CMS - Edusoft Blog</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="../assets/images/common/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2.4">
+    <link rel="stylesheet" href="../assets/css/cms/components.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/cms-base.css?v=1.0">
+    <link rel="stylesheet" href="../assets/css/cms/pages/login.css?v=1.0">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+</head>
+<body class="cms-login-body">
+
+<main class="cms-login-card" aria-labelledby="loginTitle">
+    <a href="../index.html" class="cms-login-brand">
+        <img src="../assets/images/common/logo.png" alt="Edusoft Logo">
+        <span class="logo-title" style="font-size:1.35rem;">EDUSOFT</span>
+        <span class="cms-brand-badge" style="margin-left:0;">CMS</span>
+    </a>
+
+    <h1 class="cms-login-title" id="loginTitle">Đăng nhập Quản trị Blog</h1>
+    <p class="cms-login-subtitle">Quản lý bài viết, danh mục, thư viện media và bình luận.</p>
+
+    <div class="cms-login-alert" id="loginAlert" role="alert" hidden></div>
+
+    <form id="cmsLoginForm" novalidate>
+        <div class="cms-field">
+            <label class="cms-label" for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" class="cms-input" placeholder="admin@edusoft.vn" autocomplete="username" required>
+        </div>
+
+        <div class="cms-field">
+            <label class="cms-label" for="loginPassword">Mật khẩu</label>
+            <div class="cms-password-wrap">
+                <input type="password" id="loginPassword" class="cms-input" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
+                <button type="button" id="togglePassBtn" class="cms-password-toggle" aria-label="Hiện mật khẩu">
+                    <iconify-icon icon="ph:eye"></iconify-icon>
+                </button>
+            </div>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;font-size:0.86rem;">
+            <label style="display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer;color:#475569;">
+                <input type="checkbox" id="loginRemember">
+                <span>Ghi nhớ đăng nhập (8 giờ)</span>
+            </label>
+            <a href="../blog/index.html" style="color:#0072FF;font-weight:600;">Xem trang Blog →</a>
+        </div>
+
+        <button type="submit" id="loginSubmitBtn" class="edu-btn edu-btn--primary" style="width:100%;padding:0.75rem 1rem;">
+            Đăng nhập
+        </button>
+    </form>
+
+    <div class="cms-demo-box" id="cmsDemoBox">
+        <div><strong>Chế độ Demo (Client-side):</strong> chọn nhanh tài khoản mẫu để kiểm thử phân quyền:</div>
+        <div class="cms-demo-chips">
+            <button type="button" class="cms-demo-btn" data-demo-email="admin@edusoft.vn" data-demo-pass="Admin@123">Admin (admin@edusoft.vn)</button>
+            <button type="button" class="cms-demo-btn" data-demo-email="editor@edusoft.vn" data-demo-pass="Editor@123">Editor</button>
+            <button type="button" class="cms-demo-btn" data-demo-email="author@edusoft.vn" data-demo-pass="Author@123">Author</button>
+            <button type="button" class="cms-demo-btn" data-demo-email="contributor@edusoft.vn" data-demo-pass="Contrib@123">Contributor</button>
+        </div>
+    </div>
+</main>
+
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/storage.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js" defer></script>
+<script src="../assets/js/core/firebase-config.js" defer></script>
+<script src="../assets/js/core/firebase-client.js" defer></script>
+<script src="../assets/js/core/auth-service.js" defer></script>
+<script src="../assets/js/core/repositories.js" defer></script>
+<script src="../assets/js/core/ui.js" defer></script>
+<script src="../assets/js/cms/auth.js" defer></script>
+</body>
+</html>
