@@ -189,6 +189,23 @@
                     }
                 });
 
+                document.getElementById('seed3PerCatBtn').addEventListener('click', () => {
+                    UI.confirmDelete({
+                        title: 'Đẩy 18 bài viết mẫu (3 bài/mục)',
+                        message: 'Hệ thống sẽ ghi 6 chuyên mục và đúng 3 bài viết xuất bản cho mỗi chuyên mục (tổng 18 bài + media, tags, bình luận) vào cơ sở dữ liệu.',
+                        confirmLabel: 'Đẩy dữ liệu ngay',
+                        onConfirm: async () => {
+                            const prefix = Utils.getBasePrefix();
+                            const res = await fetch(`${prefix}assets/data/blog-seed-3percat.json`, { cache: 'no-cache' });
+                            if (!res.ok) throw new Error('Không thể đọc tệp dữ liệu mẫu blog-seed-3percat.json.');
+                            const seed3 = await res.json();
+                            await Repos.SettingRepo.resetToSeed(seed3);
+                            UI.toast({ type: 'success', message: 'Đã đẩy 18 bài viết mẫu (3 bài/mục) lên cơ sở dữ liệu!' });
+                            await loadSettings();
+                        }
+                    });
+                });
+
                 document.getElementById('resetSeedBtn').addEventListener('click', () => {
                     UI.confirmDelete({
                         title: 'Khôi phục dữ liệu mẫu ban đầu',

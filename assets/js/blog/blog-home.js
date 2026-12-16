@@ -11,21 +11,63 @@
     const Shared = window.BlogShared;
     const Utils = window.EduUtils;
 
-    function bindFeaturedCarouselControls(track) {
-        const prevBtn = document.getElementById('featuredPrevBtn');
-        const nextBtn = document.getElementById('featuredNextBtn');
-        if (!track || !prevBtn || !nextBtn) return;
+    function bindFeaturedDragScroll(track) {
+        if (!track || track.dataset.dragBound === '1') return;
+        track.dataset.dragBound = '1';
 
-        const scrollStep = () => {
-            const firstCard = track.querySelector('.blog-featured-card');
-            return firstCard ? firstCard.offsetWidth + 20 : 420;
+        let isDown = false;
+        let didDrag = false;
+        let startX = 0;
+        let startScrollLeft = 0;
+
+        track.addEventListener('dragstart', (e) => {
+            e.preventDefault();
+        });
+
+        track.addEventListener('mousedown', (e) => {
+            if (e.button !== 0) return;
+            isDown = true;
+            didDrag = false;
+            startX = e.pageX;
+            startScrollLeft = track.scrollLeft;
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            const dx = e.pageX - startX;
+            if (!didDrag && Math.abs(dx) > 5) {
+                didDrag = true;
+                track.classList.add('is-dragging');
+            }
+            if (didDrag) {
+                track.scrollLeft = startScrollLeft - dx;
+            }
+        });
+
+        const stopDrag = () => {
+            if (!isDown) return;
+            isDown = false;
+            track.classList.remove('is-dragging');
+            if (didDrag) {
+                window.setTimeout(() => { didDrag = false; }, 0);
+            }
         };
 
-        prevBtn.addEventListener('click', () => {
-            track.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
-        });
-        nextBtn.addEventListener('click', () => {
-            track.scrollBy({ left: scrollStep(), behavior: 'smooth' });
+        window.addEventListener('mouseup', stopDrag);
+        window.addEventListener('blur', stopDrag);
+
+        track.addEventListener('click', (e) => {
+            if (didDrag) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+        }, true);
+
+        track.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            const firstCard = track.querySelector('.blog-featured-card');
+            const step = firstCard ? firstCard.offsetWidth + 20 : 420;
+            track.scrollBy({ left: e.key === 'ArrowRight' ? step : -step, behavior: 'smooth' });
         });
     }
 
@@ -59,7 +101,7 @@
                 }
                 if (featuredItems.length) {
                     featuredTrack.innerHTML = featuredItems.map((p) => Shared.renderFeaturedCard(p)).join('');
-                    bindFeaturedCarouselControls(featuredTrack);
+                    bindFeaturedDragScroll(featuredTrack);
                 } else {
                     featuredTrack.innerHTML = `<div style="color:#fff;padding:1rem;">Chưa có bài viết nổi bật.</div>`;
                 }

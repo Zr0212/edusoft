@@ -2031,7 +2031,11 @@
                 (seed.tags || []).forEach((t) => ops.push({ col: 'tags', id: t.id, data: t }));
                 (seed.media || []).forEach((m) => ops.push({ col: 'media', id: m.id, data: m }));
                 (seed.roles || []).forEach((r) => ops.push({ col: 'roles', id: r.id, data: r }));
-                (seed.posts || []).forEach((p) => ops.push({ col: 'posts', id: p.id, data: p }));
+                (seed.posts || []).forEach((p) => ops.push({
+                    col: 'posts',
+                    id: p.id,
+                    data: { ...p, authorId: actor.id }
+                }));
                 (seed.comments || []).forEach((c) => ops.push({ col: 'comments', id: c.id, data: c }));
                 (seed.viewsDaily || []).forEach((v) => ops.push({ col: 'viewsDaily', id: v.date, data: v }));
                 (seed.users || []).forEach((u) => {

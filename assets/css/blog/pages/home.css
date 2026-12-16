@@ -62,6 +62,26 @@
     scrollbar-width: none;
     -ms-overflow-style: none;
     scroll-behavior: smooth;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.blog-featured-track:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.75);
+    outline-offset: -4px;
+    border-radius: 16px;
+}
+
+.blog-featured-track.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+}
+
+.blog-featured-track img,
+.blog-featured-track a {
+    -webkit-user-drag: none;
 }
 
 .blog-featured-track::-webkit-scrollbar {
@@ -156,36 +176,6 @@
 
 .blog-featured-readmore:hover {
     text-decoration: underline;
-}
-
-/* Carousel Prev / Next Controls on Desktop */
-.blog-carousel-controls {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 0.5rem;
-    padding: 0.85rem clamp(1.25rem, 3.5vw, 2.5rem) 0;
-}
-
-.blog-carousel-btn {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    background: rgba(255, 255, 255, 0.16);
-    color: #FFFFFF;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    transition: background 0.2s ease, color 0.2s ease;
-}
-
-.blog-carousel-btn:hover {
-    background: #FFFFFF;
-    color: #0072FF;
 }
 
 /* ==================== 2. BÀI ĐĂNG MỚI (BENTO GRID) ==================== */
@@ -470,9 +460,6 @@
     }
     .blog-featured-thumb-link {
         min-height: 112px;
-    }
-    .blog-carousel-controls {
-        display: none;
     }
     .blog-bento-grid {
         grid-template-columns: 1fr;
